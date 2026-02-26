@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node parse_expressions.js:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(cat:*)",
+      "Bash(node --version:*)",
+      "Bash(npm:*)",
+      "Bash(node fix_spacing_json.js:*)",
+      "Bash(node:*)",
+      "Bash(copy:*)",
+      "Bash(test:*)",
+      "Bash(ls:*)",
+      "Bash(npx rimraf node_modules package-lock.json)"
+    ]
+  }
+}

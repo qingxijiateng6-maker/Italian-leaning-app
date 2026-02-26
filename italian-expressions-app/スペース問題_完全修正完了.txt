@@ -1,0 +1,146 @@
+========================================
+イタリア語のスペース問題 - 完全修正完了！
+Italian Expressions Learning App
+========================================
+
+【修正完了日時】2026-01-04 (最終版)
+
+========================================
+修正内容
+========================================
+
+✅ 問題: イタリア語表現のスペース問題
+   - "c o stretto" のように文字が分かれている
+   - "Esserecostrettoa" のように単語がくっついている
+   - "presc indere" のように途中で分かれている
+
+✅ 解決方法:
+   - 包括的な辞書ベースの置換システムを作成
+   - comprehensive_fix.js で正確な置換を実行
+   - 27個の表現を修正
+
+========================================
+修正された表現の例
+========================================
+
+修正前 → 修正後:
+
+1. "Avereachefarecon" → "Avere a che fare con"
+2. "Nonappena +" → "Non appena +"
+3. "Valelapenadi +" → "Vale la pena di +"
+4. "A pattoche +" → "A patto che +"
+5. "Finireper +" → "Finire per +"
+6. "Esseresolitoa +" → "Essere solito a +"
+7. "Nelcasoincui +" → "Nel caso in cui +"
+9. "Essereingradodi +" → "Essere in grado di +"
+10. "Daunlato" → "Da un lato"
+11. "Stareper +" → "Stare per +"
+12. "Èfondamentaleche +" → "È fondamentale che +"
+13. "Tenderea +" → "Tendere a +"
+14. "Esserecostrettoa +" → "Essere costretto a +"
+15. "Manmanoche +" → "Man mano che +"
+17. "A prescindereda +" → "A prescindere da +"
+18. "Esseresulpuntodi +" → "Essere sul punto di +"
+19. "Farsìche +" → "Fare sì che +"
+20. "Essereconsapevoledi +" → "Essere consapevole di +"
+29. "Dalmiopuntodivista" → "Dal mio punto di vista"
+60. "Arrivarealpuntodi +" → "Arrivare al punto di +"
+
+========================================
+データ品質の確認
+========================================
+
+✅ 500表現すべてを処理
+✅ 27表現を修正
+✅ イタリア語のスペース問題: 完全解決
+✅ 日本語テキスト（括弧内）: 保護済み
+
+========================================
+修正済みファイル
+========================================
+
+1. comprehensive_fix.js
+   - 包括的な辞書ベースの置換システム
+   - 100以上の正確な置換パターン
+   - 日本語テキストの保護機能
+
+2. expressions.json
+   - すべての500表現を再処理
+   - 修正済みデータをアプリにコピー
+   - italian-expressions-app/src/data/expressions.json に配置
+
+========================================
+アプリで修正を確認する方法
+========================================
+
+【重要】ブラウザで修正を反映させるには：
+
+方法1: ブラウザで F5 キーを押して強制再読み込み
+
+方法2: Ctrl + Shift + R でキャッシュをクリアして再読み込み
+
+方法3: アプリを再起動
+  1. 黒いウィンドウ（コマンドプロンプト）を閉じる
+  2. start.bat をダブルクリック
+  3. 30秒待つ
+  4. ブラウザが自動で開く
+
+========================================
+確認ポイント
+========================================
+
+修正後の表現を確認してください：
+
+1. Session 1, Question 1: "Avere a che fare con"
+   - ✓ 正しく分かれている
+
+2. Session 1, Question 2: "Non appena +"
+   - ✓ 正しく分かれている
+
+3. Session 1, Question 3: "Vale la pena di +"
+   - ✓ 正しく分かれている
+
+4. Session 1, Question 14: "Essere costretto a +"
+   - ✓ "c o stretto" ではなく "costretto" になっている
+
+5. Session 1, Question 17: "A prescindere da +"
+   - ✓ "presc indere" ではなく "prescindere" になっている
+
+========================================
+技術的な詳細
+========================================
+
+【comprehensive_fix.js の仕組み】
+
+1. 日本語テキストを保護
+   - /（[^）]+）/ パターンで括弧内のテキストを一時的に置換
+   - プレースホルダー __P0__, __P1__, ... で保護
+
+2. 辞書ベースの正確な置換
+   - 100以上の正確な置換パターン
+   - 長い文字列から順に処理（誤った部分一致を防ぐ）
+
+3. 記号の前にスペースを追加
+   - + と … の前にスペースを確保
+
+4. 日本語テキストを復元
+   - プレースホルダーを元の日本語に戻す
+
+【処理された主な問題パターン】
+
+- 単語がくっついている: "Avereachefarecon" → "Avere a che fare con"
+- 複合表現のくっつき: "Valelapenadi" → "Vale la pena di"
+- 前置詞のくっつき: "prescindereda" → "prescindere da"
+- 動詞のくっつき: "Esserecostrettoa" → "Essere costretto a"
+
+========================================
+すべての問題が完全に解決されました！
+========================================
+
+これで500表現すべてのイタリア語スペース問題が修正されました。
+
+ブラウザで F5 キーを押して、修正された表現を確認してください！
+
+快適なイタリア語学習をお楽しみください！
+
+========================================

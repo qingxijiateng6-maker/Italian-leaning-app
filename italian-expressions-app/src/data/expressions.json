@@ -1,0 +1,4004 @@
+{
+  "expressions": [
+    {
+      "id": 1,
+      "expression": "Avere a che fare con",
+      "grammarNote": "～（～と関係がある／～を扱う）",
+      "example": "Devo avere a che fare con clienti molto esigenti ogni giorno nel mio lavoro.",
+      "translation": "私は仕事で毎日とても要求の厳しい顧客と向き合わなければなりません。",
+      "session": 1
+    },
+    {
+      "id": 2,
+      "expression": "Non appena +",
+      "grammarNote": "直接法（～するとすぐに）",
+      "example": "Non appena ho ricevuto la notizia, ho deciso di cambiare completamente strategia.",
+      "translation": "その知らせを受け取るや否や、私は戦略を完全に変えることにしました。",
+      "session": 1
+    },
+    {
+      "id": 3,
+      "expression": "Vale la pena di +",
+      "grammarNote": "不定詞（～する価値がある）",
+      "example": "Vale la pena di investire tempo nello studio quotidiano di una lingua straniera.",
+      "translation": "外国語を毎日勉強することには時間をかける価値があります。",
+      "session": 1
+    },
+    {
+      "id": 4,
+      "expression": "A patto che +",
+      "grammarNote": "接続法（～という条件で）",
+      "example": "Accetterò la proposta a patto che vengano garantite condizioni di lavoro più stabili.",
+      "translation": "より安定した労働条件が保証されるなら、その提案を受け入れます。",
+      "session": 1
+    },
+    {
+      "id": 5,
+      "expression": "Finire per +",
+      "grammarNote": "不定詞（結局～することになる）",
+      "example": "Abbiamo discusso a lungo e siamo finiti per rimandare la decisione finale.",
+      "translation": "私たちは長く議論した末、結局最終決定を延期することになりました。",
+      "session": 1
+    },
+    {
+      "id": 6,
+      "expression": "Essere solito +",
+      "grammarNote": "不定詞（～するのが常だ）",
+      "example": "È solito lavorare fino a tardi quando ha una scadenza importante.",
+      "translation": "彼は重要な締切があるとき、遅くまで働くのが常です。",
+      "session": 1
+    },
+    {
+      "id": 7,
+      "expression": "Nel caso in cui +",
+      "grammarNote": "接続法（万が一～の場合には）",
+      "example": "Nel caso in cui sorgano problemi tecnici, contattate immediatamente l’assistenza.",
+      "translation": "万が一技術的な問題が発生した場合は、すぐにサポートへ連絡してください。",
+      "session": 1
+    },
+    {
+      "id": 8,
+      "expression": "Ciò che +",
+      "grammarNote": "動詞（～すること／～なもの）",
+      "example": "Ciò che conta davvero è mantenere la calma anche nelle situazioni più difficili.",
+      "translation": "本当に大切なのは、最も困難な状況でも冷静さを保つことです。",
+      "session": 1
+    },
+    {
+      "id": 9,
+      "expression": "Essere in grado di +",
+      "grammarNote": "不定詞（～できる）",
+      "example": "Non tutti sono in grado di prendere decisioni rapide sotto pressione.",
+      "translation": "プレッシャーの中で素早く決断できる人ばかりではありません。",
+      "session": 1
+    },
+    {
+      "id": 10,
+      "expression": "Da un lato …, dall’altro … （一方では…他方では…）",
+      "grammarNote": "一方では…他方では…",
+      "example": "Da un lato capisco le sue ragioni, dall’altro non posso accettare il suo comportamento.",
+      "translation": "一方で彼の理由は理解できますが、他方で彼の行動は受け入れられません。",
+      "session": 1
+    },
+    {
+      "id": 11,
+      "expression": "Stare per +",
+      "grammarNote": "不定詞（今にも～するところだ）",
+      "example": "Stavo per uscire quando mi hai chiamato all’improvviso.",
+      "translation": "ちょうど外出しようとしていたところに、あなたから突然電話が来ました。",
+      "session": 1
+    },
+    {
+      "id": 12,
+      "expression": "È fondamentale che +",
+      "grammarNote": "接続法（～することが極めて重要だ）",
+      "example": "È fondamentale che tutti rispettino le regole stabilite dall’azienda.",
+      "translation": "全員が会社の定めた規則を守ることが極めて重要です。",
+      "session": 1
+    },
+    {
+      "id": 13,
+      "expression": "Tendere a +",
+      "grammarNote": "不定詞（～する傾向がある）",
+      "example": "Le persone tendono a sottovalutare l’importanza della comunicazione efficace.",
+      "translation": "人は効果的なコミュニケーションの重要性を過小評価しがちです。",
+      "session": 1
+    },
+    {
+      "id": 14,
+      "expression": "Essere costretto a +",
+      "grammarNote": "不定詞（～せざるを得ない）",
+      "example": "Sono stato costretto a rinunciare al viaggio per motivi di lavoro.",
+      "translation": "仕事上の理由で旅行を諦めざるを得ませんでした。",
+      "session": 1
+    },
+    {
+      "id": 15,
+      "expression": "Man mano che +",
+      "grammarNote": "直接法（～するにつれて）",
+      "example": "Man mano che cresceva l’esperienza, aumentava anche la sua sicurezza.",
+      "translation": "経験が増すにつれて、彼の自信も高まっていきました。",
+      "session": 1
+    },
+    {
+      "id": 16,
+      "expression": "Nonostante +",
+      "grammarNote": "名詞／接続法（～にもかかわらず）",
+      "example": "Nonostante le difficoltà iniziali, il progetto ha avuto un grande successo.",
+      "translation": "当初の困難にもかかわらず、そのプロジェクトは大成功を収めました。",
+      "session": 1
+    },
+    {
+      "id": 17,
+      "expression": "A prescindere da +",
+      "grammarNote": "名詞（～に関係なく）",
+      "example": "A prescindere dalle opinioni personali, dobbiamo seguire le direttive ufficiali.",
+      "translation": "個人的な意見に関係なく、公式な指示に従わなければなりません。",
+      "session": 1
+    },
+    {
+      "id": 18,
+      "expression": "Essere sul punto di +",
+      "grammarNote": "不定詞（まさに～しようとしている）",
+      "example": "Era sul punto di arrendersi, ma ha trovato una nuova motivazione.",
+      "translation": "彼は諦めかけていましたが、新たな動機を見つけました。",
+      "session": 1
+    },
+    {
+      "id": 19,
+      "expression": "Fare sì che +",
+      "grammarNote": "接続法（～するようにする）",
+      "example": "Questa politica farà sì che i servizi diventino più accessibili.",
+      "translation": "この政策によって、サービスがより利用しやすくなります。",
+      "session": 1
+    },
+    {
+      "id": 20,
+      "expression": "Essere consapevole di +",
+      "grammarNote": "名詞／不定詞（～を自覚している）",
+      "example": "Sono pienamente consapevole delle responsabilità che questo ruolo comporta.",
+      "translation": "この役割が伴う責任を十分に自覚しています。",
+      "session": 1
+    },
+    {
+      "id": 21,
+      "expression": "Inbase a +",
+      "grammarNote": "名詞（～に基づいて）",
+      "example": "La decisione verrà presa in base ai dati raccolti durante l’indagine.",
+      "translation": "その決定は調査中に集められたデータに基づいて下されます。",
+      "session": 2
+    },
+    {
+      "id": 22,
+      "expression": "Mettere in dubbio +",
+      "grammarNote": "名詞（～を疑問視する）",
+      "example": "Nessuno ha messo in dubbio la sua competenza professionale.",
+      "translation": "彼の専門的能力を疑問視する人はいませんでした。",
+      "session": 2
+    },
+    {
+      "id": 23,
+      "expression": "Essere tenuto a +",
+      "grammarNote": "不定詞（～する義務がある）",
+      "example": "Il personale è tenuto a rispettare le norme di sicurezza.",
+      "translation": "スタッフは安全規則を守る義務があります。",
+      "session": 2
+    },
+    {
+      "id": 24,
+      "expression": "Al fine di +",
+      "grammarNote": "不定詞（～する目的で）",
+      "example": "La riunione è stata organizzata al fine di chiarire i punti controversi.",
+      "translation": "その会議は論点を明確にする目的で開催されました。",
+      "session": 2
+    },
+    {
+      "id": 25,
+      "expression": "Dare per scontato che +",
+      "grammarNote": "接続法（～を当然だと思う）",
+      "example": "Non dare per scontato che tutti condividano la tua opinione.",
+      "translation": "全員があなたの意見に賛成していると思い込まないでください。",
+      "session": 2
+    },
+    {
+      "id": 26,
+      "expression": "Per quanto ne so （私の知る限りでは）",
+      "grammarNote": "私の知る限りでは",
+      "example": "Per quanto ne so, la trattativa è ancora in corso e nulla è stato deciso.",
+      "translation": "私の知る限りでは、交渉はまだ進行中で、何も決まっていません。",
+      "session": 2
+    },
+    {
+      "id": 27,
+      "expression": "A dire il vero （実を言うと）",
+      "grammarNote": "実を言うと",
+      "example": "A dire il vero, non ero del tutto convinto della proposta iniziale.",
+      "translation": "正直に言うと、最初の提案には完全には納得していませんでした。",
+      "session": 2
+    },
+    {
+      "id": 28,
+      "expression": "In altre parole （言い換えれば）",
+      "grammarNote": "言い換えれば",
+      "example": "In altre parole, dobbiamo ripensare completamente il nostro approccio.",
+      "translation": "言い換えれば、私たちはアプローチを全面的に見直す必要があります。",
+      "session": 2
+    },
+    {
+      "id": 29,
+      "expression": "Dal mio punto di vista （私の観点では）",
+      "grammarNote": "私の観点では",
+      "example": "Dal mio punto di vista, la comunicazione interna potrebbe essere migliorata.",
+      "translation": "私の観点では、社内コミュニケーションには改善の余地があります。",
+      "session": 2
+    },
+    {
+      "id": 30,
+      "expression": "In linea di massima （概して言えば）",
+      "grammarNote": "概して言えば",
+      "example": "In linea di massima, sono d’accordo con la strategia proposta dal management.",
+      "translation": "概して言えば、経営陣の提案した戦略に賛成です。",
+      "session": 2
+    },
+    {
+      "id": 31,
+      "expression": "Senzaombradidubbio （疑いなく）",
+      "grammarNote": "疑いなく",
+      "example": "Senza ombra di dubbio, questa è stata una delle decisioni più difficili.",
+      "translation": "疑いなく、これは最も難しい決断の一つでした。",
+      "session": 2
+    },
+    {
+      "id": 32,
+      "expression": "Allalucedi（～を踏まえて）",
+      "grammarNote": "～を踏まえて",
+      "example": "Alla luce degli ultimi eventi, è necessario rivedere il piano.",
+      "translation": "最近の出来事を踏まえ、計画を見直す必要があります。",
+      "session": 2
+    },
+    {
+      "id": 33,
+      "expression": "Di comune accordo（合意の上で）",
+      "grammarNote": "合意の上で",
+      "example": "Abbiamo deciso di comune accordo di posticipare il progetto.",
+      "translation": "私たちは合意の上でプロジェクトを延期することにしました。",
+      "session": 2
+    },
+    {
+      "id": 34,
+      "expression": "In effetti（実際のところ）",
+      "grammarNote": "実際のところ",
+      "example": "In effetti, i risultati ottenuti sono stati migliori del previsto.",
+      "translation": "実際のところ、得られた結果は予想以上に良いものでした。",
+      "session": 2
+    },
+    {
+      "id": 35,
+      "expression": "A lungo termine （長期的に見て）",
+      "grammarNote": "長期的に見て",
+      "example": "A lungo termine, questa scelta porterà benefici significativi all’azienda.",
+      "translation": "長期的に見れば、この選択は会社に大きな利益をもたらします。",
+      "session": 2
+    },
+    {
+      "id": 36,
+      "expression": "Per il momento （今のところ）",
+      "grammarNote": "今のところ",
+      "example": "Per il momento, preferisco non esprimere un giudizio definitivo.",
+      "translation": "今のところ、最終的な判断は控えたいと思います。",
+      "session": 2
+    },
+    {
+      "id": 37,
+      "expression": "Inprimoluogo （第一に）",
+      "grammarNote": "第一に",
+      "example": "In primo luogo, dobbiamo identificare chiaramente le priorità.",
+      "translation": "第一に、優先事項を明確に特定する必要があります。",
+      "session": 2
+    },
+    {
+      "id": 38,
+      "expression": "In secondo luogo （第二に）",
+      "grammarNote": "第二に",
+      "example": "In secondo luogo, sarà fondamentale allocare correttamente le risorse.",
+      "translation": "第二に、資源を適切に配分することが重要になります。",
+      "session": 2
+    },
+    {
+      "id": 39,
+      "expression": "A dire poco （控えめに言っても）",
+      "grammarNote": "控えめに言っても",
+      "example": "La situazione è, a dire poco, estremamente complessa.",
+      "translation": "その状況は控えめに言っても、極めて複雑です。",
+      "session": 2
+    },
+    {
+      "id": 40,
+      "expression": "Di fatto （事実上）",
+      "grammarNote": "事実上",
+      "example": "Di fatto, questa decisione cambia completamente gli equilibri interni.",
+      "translation": "事実上、この決定は内部のバランスを完全に変えます。",
+      "session": 2
+    },
+    {
+      "id": 41,
+      "expression": "In tal senso （その意味で）",
+      "grammarNote": "その意味で",
+      "example": "In tal senso, il dialogo tra le parti rimane essenziale.",
+      "translation": "その意味で、当事者間の対話は依然として不可欠です。",
+      "session": 3
+    },
+    {
+      "id": 42,
+      "expression": "Per certi versi（ある意味では）",
+      "grammarNote": "ある意味では",
+      "example": "Per certi versi, questa esperienza è stata estremamente formativa.",
+      "translation": "ある意味では、この経験は非常にためになるものでした。",
+      "session": 3
+    },
+    {
+      "id": 43,
+      "expression": "In ultima analisi（最終的には）",
+      "grammarNote": "最終的には",
+      "example": "In ultima analisi, la responsabilità ricade su chi prende la decisione.",
+      "translation": "最終的には、責任は決定を下す人にあります。",
+      "session": 3
+    },
+    {
+      "id": 44,
+      "expression": "In poche parole （一言で言えば）",
+      "grammarNote": "一言で言えば",
+      "example": "In poche parole, dobbiamo agire con maggiore prudenza.",
+      "translation": "一言で言えば、もっと慎重に行動する必要があります。",
+      "session": 3
+    },
+    {
+      "id": 45,
+      "expression": "A quantopare（どうやら～らしい）",
+      "grammarNote": "どうやら～らしい",
+      "example": "A quanto pare, il progetto subirà ulteriori ritardi.",
+      "translation": "どうやら、そのプロジェクトはさらに遅れるようです。",
+      "session": 3
+    },
+    {
+      "id": 46,
+      "expression": "In un certo senso （ある意味で）",
+      "grammarNote": "ある意味で",
+      "example": "In un certo senso, questa crisi rappresenta anche un’opportunità.",
+      "translation": "ある意味で、この危機はチャンスでもあります。",
+      "session": 3
+    },
+    {
+      "id": 47,
+      "expression": "Di conseguenza （その結果）",
+      "grammarNote": "その結果",
+      "example": "Le vendite sono diminuite e, di conseguenza, il budget è stato ridotto.",
+      "translation": "売上が減少し、その結果予算が削減されました。",
+      "session": 3
+    },
+    {
+      "id": 48,
+      "expression": "Al contrario（それどころか）",
+      "grammarNote": "それどころか",
+      "example": "Non ha peggiorato la situazione, al contrario l’ha migliorata.",
+      "translation": "状況を悪化させたどころか、むしろ改善しました。",
+      "session": 3
+    },
+    {
+      "id": 49,
+      "expression": "In via eccezionale （例外的に）",
+      "grammarNote": "例外的に",
+      "example": "In via eccezionale, l’ufficio rimarrà aperto anche domenica.",
+      "translation": "例外的に、オフィスは日曜日も開いています。",
+      "session": 3
+    },
+    {
+      "id": 50,
+      "expression": "Per quanto riguarda（～に関しては）",
+      "grammarNote": "～に関しては",
+      "example": "Per quanto riguarda la qualità del servizio, non abbiamo ricevuto reclami.",
+      "translation": "サービスの質に関しては、苦情は受けていません。",
+      "session": 3
+    },
+    {
+      "id": 51,
+      "expression": "Non è detto che +",
+      "grammarNote": "接続法（～とは限らない）",
+      "example": "Non è detto che questa soluzione funzioni in tutte le situazioni possibili.",
+      "translation": "この解決策があらゆる状況で機能するとは限りません。",
+      "session": 3
+    },
+    {
+      "id": 52,
+      "expression": "A meno che +",
+      "grammarNote": "接続法（～でない限り）",
+      "example": "Non partiremo a meno che le condizioni meteorologiche migliorino sensibilmente.",
+      "translation": "天候が大幅に改善しない限り、私たちは出発しません。",
+      "session": 3
+    },
+    {
+      "id": 53,
+      "expression": "È lecito chiedersi se +",
+      "grammarNote": "接続法（～かどうか疑問に思うのはもっともだ）",
+      "example": "È lecito chiedersi se tali misure siano davvero sufficienti.",
+      "translation": "それらの措置が本当に十分なのか疑問に思うのはもっともです。",
+      "session": 3
+    },
+    {
+      "id": 54,
+      "expression": "Far fronte a +",
+      "grammarNote": "名詞（～に対処する）",
+      "example": "L’azienda deve far fronte a una concorrenza sempre più aggressiva.",
+      "translation": "その企業はますます激化する競争に対処しなければなりません。",
+      "session": 3
+    },
+    {
+      "id": 55,
+      "expression": "Tenere conto di +",
+      "grammarNote": "名詞（～を考慮に入れる）",
+      "example": "Bisogna tenere conto delle conseguenze a lungo termine di questa scelta.",
+      "translation": "この選択の長期的な影響を考慮に入れる必要があります。",
+      "session": 3
+    },
+    {
+      "id": 56,
+      "expression": "Non vedere l’ora di +",
+      "grammarNote": "不定詞（～するのが待ちきれない）",
+      "example": "Non vedo l’ora di mettere in pratica ciò che ho imparato.",
+      "translation": "学んだことを実践するのが待ちきれません。",
+      "session": 3
+    },
+    {
+      "id": 57,
+      "expression": "Essere suscettibile di +",
+      "grammarNote": "名詞／不定詞（～を受けやすい／～されうる）",
+      "example": "Il regolamento è suscettibile di modifiche future.",
+      "translation": "その規則は将来的に変更される可能性があります。",
+      "session": 3
+    },
+    {
+      "id": 58,
+      "expression": "Contribuire a +",
+      "grammarNote": "不定詞（～に貢献する）",
+      "example": "Una comunicazione chiara contribuisce a evitare malintesi inutili.",
+      "translation": "明確なコミュニケーションは不要な誤解を避けるのに役立ちます。",
+      "session": 3
+    },
+    {
+      "id": 59,
+      "expression": "Essere chiamato a +",
+      "grammarNote": "不定詞（～する役割を担う）",
+      "example": "Il governo è chiamato a prendere decisioni difficili.",
+      "translation": "政府は困難な決断を下す役割を担っています。",
+      "session": 3
+    },
+    {
+      "id": 60,
+      "expression": "Arrivare al punto di +",
+      "grammarNote": "不定詞（～する段階に至る）",
+      "example": "Siamo arrivati al punto di dover rivedere l’intero progetto.",
+      "translation": "私たちはプロジェクト全体を見直さなければならない段階に至りました。",
+      "session": 3
+    },
+    {
+      "id": 61,
+      "expression": "È opportuno che +",
+      "grammarNote": "接続法（～するのが望ましい）",
+      "example": "È opportuno che la questione venga affrontata con cautela.",
+      "translation": "その問題は慎重に扱われるのが望ましいです。",
+      "session": 4
+    },
+    {
+      "id": 62,
+      "expression": "Essere frutto di +",
+      "grammarNote": "名詞（～の結果である）",
+      "example": "Il successo ottenuto è frutto di anni di lavoro costante.",
+      "translation": "得られた成功は長年の継続的な努力の結果です。",
+      "session": 4
+    },
+    {
+      "id": 63,
+      "expression": "Lasciar intendere che +",
+      "grammarNote": "接続法（～であることを示唆する）",
+      "example": "Le sue parole lasciano intendere che la situazione sia più grave.",
+      "translation": "彼の言葉は、状況がより深刻であることを示唆しています。",
+      "session": 4
+    },
+    {
+      "id": 64,
+      "expression": "Portare a +",
+      "grammarNote": "名詞／不定詞（～につながる）",
+      "example": "Questa scelta potrebbe portare a conseguenze impreviste.",
+      "translation": "この選択は予期しない結果につながる可能性があります。",
+      "session": 4
+    },
+    {
+      "id": 65,
+      "expression": "Essere soggetto a +",
+      "grammarNote": "名詞（～の対象となる）",
+      "example": "Il contratto è soggetto a revisione annuale.",
+      "translation": "その契約は年次見直しの対象となります。",
+      "session": 4
+    },
+    {
+      "id": 66,
+      "expression": "Nel momento in cui +",
+      "grammarNote": "直接法（～した瞬間に）",
+      "example": "Nel momento in cui ha capito l’errore, ha cambiato atteggiamento.",
+      "translation": "その誤りに気づいた瞬間、彼は態度を変えました。",
+      "session": 4
+    },
+    {
+      "id": 67,
+      "expression": "A seconda che +",
+      "grammarNote": "接続法（～かどうかによって）",
+      "example": "Il risultato varia a seconda che si considerino fattori interni o esterni.",
+      "translation": "結果は内部要因を見るか外部要因を見るかによって異なります。",
+      "session": 4
+    },
+    {
+      "id": 68,
+      "expression": "Non può fare a meno di +",
+      "grammarNote": "不定詞（～せずにはいられない）",
+      "example": "Non posso fare a meno di notare una certa incoerenza nel discorso.",
+      "translation": "その話の中にある種の矛盾を指摘せずにはいられません。",
+      "session": 4
+    },
+    {
+      "id": 69,
+      "expression": "Essere indice di +",
+      "grammarNote": "名詞（～の兆候である）",
+      "example": "Questo aumento è indice di una ripresa economica graduale.",
+      "translation": "この増加は段階的な経済回復の兆候です。",
+      "session": 4
+    },
+    {
+      "id": 70,
+      "expression": "Mettere in atto +",
+      "grammarNote": "名詞（～を実施する）",
+      "example": "Il piano verrà messo in atto a partire dal prossimo mese.",
+      "translation": "その計画は来月から実施されます。",
+      "session": 4
+    },
+    {
+      "id": 71,
+      "expression": "È improbabile che +",
+      "grammarNote": "接続法（～である可能性は低い）",
+      "example": "È improbabile che la situazione cambi nel breve periodo.",
+      "translation": "短期間で状況が変わる可能性は低いです。",
+      "session": 4
+    },
+    {
+      "id": 72,
+      "expression": "Essere volto a +",
+      "grammarNote": "不定詞（～を目的としている）",
+      "example": "Il provvedimento è volto a ridurre le disuguaglianze sociali.",
+      "translation": "その施策は社会的不平等を減らすことを目的としています。",
+      "session": 4
+    },
+    {
+      "id": 73,
+      "expression": "Aver luogo （行われる）",
+      "grammarNote": "行われる",
+      "example": "La conferenza avrà luogo presso la sede centrale.",
+      "translation": "会議は本部で開催されます。",
+      "session": 4
+    },
+    {
+      "id": 74,
+      "expression": "Essere riconducibile a +",
+      "grammarNote": "名詞（～に起因する）",
+      "example": "Il problema è riconducibile a una cattiva pianificazione iniziale.",
+      "translation": "その問題は当初の不十分な計画に起因しています。",
+      "session": 4
+    },
+    {
+      "id": 75,
+      "expression": "Porre l’accento su +",
+      "grammarNote": "名詞（～を強調する）",
+      "example": "Il relatore ha posto l’accento sull’importanza della cooperazione.",
+      "translation": "講演者は協力の重要性を強調しました。",
+      "session": 4
+    },
+    {
+      "id": 76,
+      "expression": "In sostanza （要するに）",
+      "grammarNote": "要するに",
+      "example": "In sostanza, ci viene chiesto di fare di più con meno risorse.",
+      "translation": "要するに、より少ない資源でより多くを求められています。",
+      "session": 4
+    },
+    {
+      "id": 77,
+      "expression": "A tutti gli effetti（あらゆる点で）",
+      "grammarNote": "あらゆる点で",
+      "example": "A tutti gli effetti, si tratta di una nuova fase del progetto.",
+      "translation": "あらゆる点で、それはプロジェクトの新たな段階です。",
+      "session": 4
+    },
+    {
+      "id": 78,
+      "expression": "In tempi brevi（短期間で）",
+      "grammarNote": "短期間で",
+      "example": "Il problema dovrebbe essere risolto in tempi brevi.",
+      "translation": "その問題は短期間で解決されるはずです。",
+      "session": 4
+    },
+    {
+      "id": 79,
+      "expression": "In via definitiva（最終的に）",
+      "grammarNote": "最終的に",
+      "example": "La decisione verrà presa in via definitiva domani.",
+      "translation": "その決定は明日、最終的に下されます。",
+      "session": 4
+    },
+    {
+      "id": 80,
+      "expression": "A prima vista （一見すると）",
+      "grammarNote": "一見すると",
+      "example": "A prima vista, la proposta sembra ragionevole.",
+      "translation": "一見すると、その提案は理にかなっているように見えます。",
+      "session": 4
+    },
+    {
+      "id": 81,
+      "expression": "In base a quanto emerso （明らかになったことに基づき）",
+      "grammarNote": "明らかになったことに基づき",
+      "example": "In base a quanto emerso, sarà necessario intervenire subito.",
+      "translation": "明らかになったことに基づき、直ちに対応する必要があります。",
+      "session": 5
+    },
+    {
+      "id": 82,
+      "expression": "Nel complesso （全体として）",
+      "grammarNote": "全体として",
+      "example": "Nel complesso, il bilancio dell’iniziativa è positivo.",
+      "translation": "全体として、その取り組みの評価は前向きです。",
+      "session": 5
+    },
+    {
+      "id": 83,
+      "expression": "In maniera significativa（著しく）",
+      "grammarNote": "著しく",
+      "example": "I costi sono aumentati in maniera significativa negli ultimi anni.",
+      "translation": "ここ数年でコストは著しく増加しました。",
+      "session": 5
+    },
+    {
+      "id": 84,
+      "expression": "Con ogni probabilità （おそらく）",
+      "grammarNote": "おそらく",
+      "example": "Con ogni probabilità, l’accordo verrà firmato a breve.",
+      "translation": "おそらく、その合意は近いうちに締結されるでしょう。",
+      "session": 5
+    },
+    {
+      "id": 85,
+      "expression": "Nel frattempo （その間に）",
+      "grammarNote": "その間に",
+      "example": "Nel frattempo, continueremo a monitorare la situazione.",
+      "translation": "その間、状況の監視を続けます。",
+      "session": 5
+    },
+    {
+      "id": 86,
+      "expression": "In termini di（～の観点で）",
+      "grammarNote": "～の観点で",
+      "example": "In termini di efficienza, il nuovo sistema è superiore.",
+      "translation": "効率性の観点では、新しいシステムのほうが優れています。",
+      "session": 5
+    },
+    {
+      "id": 87,
+      "expression": "Per definizione （定義上）",
+      "grammarNote": "定義上",
+      "example": "Per definizione, una crisi implica un cambiamento profondo.",
+      "translation": "定義上、危機とは根本的な変化を伴うものです。",
+      "session": 5
+    },
+    {
+      "id": 88,
+      "expression": "Nella migliore delle ipotesi （最良の場合でも）",
+      "grammarNote": "最良の場合でも",
+      "example": "Nella migliore delle ipotesi, otterremo risultati limitati.",
+      "translation": "最良の場合でも、得られる成果は限定的でしょう。",
+      "session": 5
+    },
+    {
+      "id": 89,
+      "expression": "In larga misura（大部分において）",
+      "grammarNote": "大部分において",
+      "example": "Il successo dipende in larga misura dalla collaborazione tra i reparti.",
+      "translation": "成功は大部分において部署間の協力にかかっています。",
+      "session": 5
+    },
+    {
+      "id": 90,
+      "expression": "In modo o nell’altro （何らかの形で）",
+      "grammarNote": "何らかの形で",
+      "example": "In modo o nell’altro, dovremo affrontare il problema.",
+      "translation": "何らかの形で、その問題に向き合わなければなりません。",
+      "session": 5
+    },
+    {
+      "id": 91,
+      "expression": "Di per sé（それ自体は）",
+      "grammarNote": "それ自体は",
+      "example": "Il cambiamento, di per sé, non è necessariamente negativo.",
+      "translation": "変化それ自体は、必ずしも悪いものではありません。",
+      "session": 5
+    },
+    {
+      "id": 92,
+      "expression": "In risposta a （～への対応として）",
+      "grammarNote": "～への対応として",
+      "example": "La misura è stata adottata in risposta alle crescenti critiche.",
+      "translation": "その措置は高まる批判への対応として採用されました。",
+      "session": 5
+    },
+    {
+      "id": 93,
+      "expression": "In conformità con（～に従って）",
+      "grammarNote": "～に従って",
+      "example": "Il progetto è stato sviluppato in conformità con le normative vigenti.",
+      "translation": "そのプロジェクトは現行規則に従って開発されました。",
+      "session": 5
+    },
+    {
+      "id": 94,
+      "expression": "In prospettiva （将来的には）",
+      "grammarNote": "将来的には",
+      "example": "In prospettiva, questa scelta potrebbe rivelarsi vincente.",
+      "translation": "将来的には、この選択が成功と判明するかもしれません。",
+      "session": 5
+    },
+    {
+      "id": 95,
+      "expression": "A conti fatti（結局のところ）",
+      "grammarNote": "結局のところ",
+      "example": "A conti fatti, l’investimento si è rivelato conveniente.",
+      "translation": "結局のところ、その投資は有益だったと分かりました。",
+      "session": 5
+    },
+    {
+      "id": 96,
+      "expression": "In via preliminare （予備的に）",
+      "grammarNote": "予備的に",
+      "example": "In via preliminare, verranno effettuate alcune verifiche.",
+      "translation": "予備的に、いくつかの確認が行われます。",
+      "session": 5
+    },
+    {
+      "id": 97,
+      "expression": "In nome di（～の名の下に）",
+      "grammarNote": "～の名の下に",
+      "example": "In nome della trasparenza, sono state pubblicate tutte le informazioni.",
+      "translation": "透明性の名の下に、すべての情報が公開されました。",
+      "session": 5
+    },
+    {
+      "id": 98,
+      "expression": "In assenza di（～がない場合）",
+      "grammarNote": "～がない場合",
+      "example": "In assenza di prove concrete, è difficile trarre conclusioni.",
+      "translation": "具体的な証拠がない場合、結論を出すのは困難です。",
+      "session": 5
+    },
+    {
+      "id": 99,
+      "expression": "Alla fine dei conti（最終的には）",
+      "grammarNote": "最終的には",
+      "example": "Alla fine dei conti, ciò che conta è il risultato.",
+      "translation": "最終的には、結果が重要です。",
+      "session": 5
+    },
+    {
+      "id": 100,
+      "expression": "In via generale （一般的に言って）",
+      "grammarNote": "一般的に言って",
+      "example": "In via generale, queste regole vengono applicate con coerenza.",
+      "translation": "一般的に言って、これらの規則は一貫して適用されています。",
+      "session": 5
+    },
+    {
+      "id": 101,
+      "expression": "A presupporre che +",
+      "grammarNote": "接続法（～だと仮定すれば）",
+      "example": "A presupporre che i dati siano corretti, le conclusioni appaiono fondate.",
+      "translation": "データが正しいと仮定すれば、その結論は妥当だと思われます。",
+      "session": 6
+    },
+    {
+      "id": 102,
+      "expression": "Nontanto … quanto … （～というよりむしろ…）",
+      "grammarNote": "～というよりむしろ…",
+      "example": "Il problema non è tanto economico quanto organizzativo.",
+      "translation": "その問題は経済的というより、むしろ組織的なものです。",
+      "session": 6
+    },
+    {
+      "id": 103,
+      "expression": "Essere legato a +",
+      "grammarNote": "名詞（～に結びついている）",
+      "example": "Il successo dell’iniziativa è strettamente legato alla partecipazione attiva.",
+      "translation": "その取り組みの成功は積極的な参加と密接に結びついています。",
+      "session": 6
+    },
+    {
+      "id": 104,
+      "expression": "Non si può escludere che +",
+      "grammarNote": "接続法（～の可能性は否定できない）",
+      "example": "Non si può escludere che la situazione peggiori ulteriormente.",
+      "translation": "状況がさらに悪化する可能性は否定できません。",
+      "session": 6
+    },
+    {
+      "id": 105,
+      "expression": "Essere il caso di +",
+      "grammarNote": "不定詞（～するのが適切だ）",
+      "example": "È il caso di riconsiderare le priorità prima di procedere.",
+      "translation": "先に進む前に優先事項を再考するのが適切です。",
+      "session": 6
+    },
+    {
+      "id": 106,
+      "expression": "In quanto +",
+      "grammarNote": "名詞（～という立場で）",
+      "example": "In quanto responsabile del progetto, deve prendere una decisione finale.",
+      "translation": "プロジェクト責任者という立場で、彼は最終決定を下さなければなりません。",
+      "session": 6
+    },
+    {
+      "id": 107,
+      "expression": "Far leva su +",
+      "grammarNote": "名詞（～を利用する／活用する）",
+      "example": "La campagna ha fatto leva su argomenti emotivi per convincere il pubblico.",
+      "translation": "そのキャンペーンは人々を説得するために感情的な要素を活用しました。",
+      "session": 6
+    },
+    {
+      "id": 108,
+      "expression": "Non è da escludere che +",
+      "grammarNote": "接続法（～もあり得る）",
+      "example": "Non è da escludere che l’accordo venga rivisto.",
+      "translation": "その合意が見直される可能性もあります。",
+      "session": 6
+    },
+    {
+      "id": 109,
+      "expression": "Essere incline a +",
+      "grammarNote": "不定詞（～しがちである）",
+      "example": "È incline a rimandare le decisioni più difficili.",
+      "translation": "彼は難しい決断を先延ばしにしがちです。",
+      "session": 6
+    },
+    {
+      "id": 110,
+      "expression": "Nonsolo … ma anche … （～だけでなく…も）",
+      "grammarNote": "～だけでなく…も",
+      "example": "Il provvedimento non solo riduce i costi, ma anche migliora l’efficienza.",
+      "translation": "その施策はコストを削減するだけでなく、効率も向上させます。",
+      "session": 6
+    },
+    {
+      "id": 111,
+      "expression": "A condizione che +",
+      "grammarNote": "接続法（～という条件で）",
+      "example": "Accetteremo l’accordo a condizione che vengano rispettati i termini.",
+      "translation": "条件が守られるなら、その合意を受け入れます。",
+      "session": 6
+    },
+    {
+      "id": 112,
+      "expression": "Essere destinato a +",
+      "grammarNote": "不定詞（～する運命にある）",
+      "example": "Il progetto è destinato a fallire senza un sostegno adeguato.",
+      "translation": "適切な支援がなければ、そのプロジェクトは失敗する運命にあります。",
+      "session": 6
+    },
+    {
+      "id": 113,
+      "expression": "In virtù di +",
+      "grammarNote": "名詞（～により）",
+      "example": "In virtù delle nuove norme, la procedura è stata semplificata.",
+      "translation": "新しい規則により、手続きが簡素化されました。",
+      "session": 6
+    },
+    {
+      "id": 114,
+      "expression": "Non c’è dubbio che +",
+      "grammarNote": "接続法（～は間違いない）",
+      "example": "Non c’è dubbio che questa riforma abbia un impatto significativo.",
+      "translation": "この改革が大きな影響を与えることは間違いありません。",
+      "session": 6
+    },
+    {
+      "id": 115,
+      "expression": "Essere coerente con +",
+      "grammarNote": "名詞（～と整合している）",
+      "example": "La strategia proposta è coerente con gli obiettivi dichiarati.",
+      "translation": "提案された戦略は、掲げられた目標と整合しています。",
+      "session": 6
+    },
+    {
+      "id": 116,
+      "expression": "Non a caso （偶然ではなく）",
+      "grammarNote": "偶然ではなく",
+      "example": "Non a caso, questa regione attira numerosi investimenti stranieri.",
+      "translation": "偶然ではなく、この地域は多くの外国投資を引きつけています。",
+      "session": 6
+    },
+    {
+      "id": 117,
+      "expression": "Essere soggetto al rischio di +",
+      "grammarNote": "名詞（～のリスクにさらされる）",
+      "example": "Il settore è soggetto al rischio di forti oscillazioni.",
+      "translation": "その分野は大きな変動のリスクにさらされています。",
+      "session": 6
+    },
+    {
+      "id": 118,
+      "expression": "Non basta +",
+      "grammarNote": "不定詞（～するだけでは不十分だ）",
+      "example": "Non basta aumentare i fondi per risolvere il problema.",
+      "translation": "資金を増やすだけでは、その問題は解決しません。",
+      "session": 6
+    },
+    {
+      "id": 119,
+      "expression": "Dare adito a +",
+      "grammarNote": "名詞（～の余地を与える）",
+      "example": "Questa formulazione dà adito a interpretazioni diverse.",
+      "translation": "この表現はさまざまな解釈の余地を与えます。",
+      "session": 6
+    },
+    {
+      "id": 120,
+      "expression": "Essere in linea con +",
+      "grammarNote": "名詞（～と一致している）",
+      "example": "La proposta è in linea con le aspettative del pubblico.",
+      "translation": "その提案は世間の期待と一致しています。",
+      "session": 6
+    },
+    {
+      "id": 121,
+      "expression": "Non è sufficiente che +",
+      "grammarNote": "接続法（～だけでは十分ではない）",
+      "example": "Non è sufficiente che la legge venga approvata rapidamente.",
+      "translation": "法律が迅速に承認されるだけでは十分ではありません。",
+      "session": 7
+    },
+    {
+      "id": 122,
+      "expression": "Essere sintomo di +",
+      "grammarNote": "名詞（～の兆候である）",
+      "example": "Questo comportamento è sintomo di una crescente insoddisfazione.",
+      "translation": "この行動は高まる不満の兆候です。",
+      "session": 7
+    },
+    {
+      "id": 123,
+      "expression": "A discapito di +",
+      "grammarNote": "名詞（～を犠牲にして）",
+      "example": "La crescita è avvenuta a discapito della qualità del servizio.",
+      "translation": "その成長はサービスの質を犠牲にして達成されました。",
+      "session": 7
+    },
+    {
+      "id": 124,
+      "expression": "Non vi è alcun dubbio che +",
+      "grammarNote": "接続法（～であることは疑いない）",
+      "example": "Non vi è alcun dubbio che il contesto sia cambiato radicalmente.",
+      "translation": "状況が根本的に変化したことは疑いありません。",
+      "session": 7
+    },
+    {
+      "id": 125,
+      "expression": "Essere alla base di +",
+      "grammarNote": "名詞（～の根底にある）",
+      "example": "La fiducia reciproca è alla base di ogni collaborazione efficace.",
+      "translation": "相互の信頼は、あらゆる効果的な協力関係の基盤です。",
+      "session": 7
+    },
+    {
+      "id": 126,
+      "expression": "A ben vedere （よく考えてみると）",
+      "grammarNote": "よく考えてみると",
+      "example": "A ben vedere, la questione è più complessa di quanto sembri.",
+      "translation": "よく考えてみると、その問題は見かけ以上に複雑です。",
+      "session": 7
+    },
+    {
+      "id": 127,
+      "expression": "Ne consegue che（その結果～となる）",
+      "grammarNote": "その結果～となる",
+      "example": "I costi sono aumentati; ne consegue che il budget va rivisto.",
+      "translation": "コストが増加しました。その結果、予算を見直す必要があります。",
+      "session": 7
+    },
+    {
+      "id": 128,
+      "expression": "In modo particolare（特に）",
+      "grammarNote": "特に",
+      "example": "La riforma riguarda in modo particolare i giovani lavoratori.",
+      "translation": "その改革は特に若い労働者に関係しています。",
+      "session": 7
+    },
+    {
+      "id": 129,
+      "expression": "A rigor di logica （論理的に言えば）",
+      "grammarNote": "論理的に言えば",
+      "example": "A rigor di logica, la conclusione appare inevitabile.",
+      "translation": "論理的に言えば、その結論は避けられません。",
+      "session": 7
+    },
+    {
+      "id": 130,
+      "expression": "In tutta franchezza （率直に言って）",
+      "grammarNote": "率直に言って",
+      "example": "In tutta franchezza, non condivido pienamente questa posizione.",
+      "translation": "率直に言って、その立場には完全には賛同できません。",
+      "session": 7
+    },
+    {
+      "id": 131,
+      "expression": "In termini assoluti（絶対的な意味で）",
+      "grammarNote": "絶対的な意味で",
+      "example": "In termini assoluti, i risultati restano modesti.",
+      "translation": "絶対的な意味では、成果は控えめなままです。",
+      "session": 7
+    },
+    {
+      "id": 132,
+      "expression": "Per certi aspetti（ある側面では）",
+      "grammarNote": "ある側面では",
+      "example": "Per certi aspetti, la situazione è migliorata rispetto al passato.",
+      "translation": "ある側面では、状況は過去に比べて改善しています。",
+      "session": 7
+    },
+    {
+      "id": 133,
+      "expression": "In ultima istanza （最終的な段階で）",
+      "grammarNote": "最終的な段階で",
+      "example": "In ultima istanza, spetta al parlamento prendere una decisione.",
+      "translation": "最終的な段階では、議会が決定を下す責任を負います。",
+      "session": 7
+    },
+    {
+      "id": 134,
+      "expression": "In via straordinaria （特別に）",
+      "grammarNote": "特別に",
+      "example": "In via straordinaria, sono state concesse ulteriori risorse.",
+      "translation": "特別に、追加の資源が与えられました。",
+      "session": 7
+    },
+    {
+      "id": 135,
+      "expression": "Di riflesso （その反動で）",
+      "grammarNote": "その反動で",
+      "example": "Le vendite sono calate e, di riflesso, la produzione è stata ridotta.",
+      "translation": "売上が落ち、その反動で生産が縮小されました。",
+      "session": 7
+    },
+    {
+      "id": 136,
+      "expression": "In modo significativo （大幅に）",
+      "grammarNote": "大幅に",
+      "example": "La qualità del servizio è migliorata in modo significativo.",
+      "translation": "サービスの質は大幅に向上しました。",
+      "session": 7
+    },
+    {
+      "id": 137,
+      "expression": "In via residuale （残余的に）",
+      "grammarNote": "残余的に",
+      "example": "Le risorse rimanenti verranno utilizzate in via residuale.",
+      "translation": "残りの資源は補足的に使用されます。",
+      "session": 7
+    },
+    {
+      "id": 138,
+      "expression": "A partire da （～を起点として）",
+      "grammarNote": "～を起点として",
+      "example": "A partire dal prossimo anno, entreranno in vigore nuove regole.",
+      "translation": "来年を起点として、新しい規則が施行されます。",
+      "session": 7
+    },
+    {
+      "id": 139,
+      "expression": "In piena autonomia （完全に自主的に）",
+      "grammarNote": "完全に自主的に",
+      "example": "Il team ha operato in piena autonomia.",
+      "translation": "そのチームは完全に自主的に活動しました。",
+      "session": 7
+    },
+    {
+      "id": 140,
+      "expression": "A prescindere da ciò （それとは関係なく）",
+      "grammarNote": "それとは関係なく",
+      "example": "A prescindere da ciò, è necessario mantenere un dialogo aperto.",
+      "translation": "それとは関係なく、対話を続ける必要があります。",
+      "session": 7
+    },
+    {
+      "id": 141,
+      "expression": "Nel merito （本質的に）",
+      "grammarNote": "本質的に",
+      "example": "Nel merito, la proposta presenta diversi punti critici.",
+      "translation": "本質的に見ると、その提案にはいくつかの問題点があります。",
+      "session": 8
+    },
+    {
+      "id": 142,
+      "expression": "In via sperimentale （試験的に）",
+      "grammarNote": "試験的に",
+      "example": "Il programma verrà avviato in via sperimentale.",
+      "translation": "そのプログラムは試験的に開始されます。",
+      "session": 8
+    },
+    {
+      "id": 143,
+      "expression": "In linea di principio （原則として）",
+      "grammarNote": "原則として",
+      "example": "In linea di principio, siamo favorevoli alla riforma.",
+      "translation": "原則として、その改革には賛成です。",
+      "session": 8
+    },
+    {
+      "id": 144,
+      "expression": "A seconda dei casi （場合によっては）",
+      "grammarNote": "場合によっては",
+      "example": "A seconda dei casi, la procedura può variare.",
+      "translation": "場合によっては、手続きが異なります。",
+      "session": 8
+    },
+    {
+      "id": 145,
+      "expression": "In via prioritari a（優先的に）",
+      "grammarNote": "優先的に",
+      "example": "I fondi verranno assegnati in via prioritaria ai progetti strategici.",
+      "translation": "資金は戦略的プロジェクトに優先的に配分されます。",
+      "session": 8
+    },
+    {
+      "id": 146,
+      "expression": "In forma indiretta （間接的に）",
+      "grammarNote": "間接的に",
+      "example": "Il messaggio è stato comunicato in forma indiretta.",
+      "translation": "そのメッセージは間接的に伝えられました。",
+      "session": 8
+    },
+    {
+      "id": 147,
+      "expression": "In senso lato （広い意味で）",
+      "grammarNote": "広い意味で",
+      "example": "In senso lato, la cultura include anche le abitudini quotidiane.",
+      "translation": "広い意味では、文化には日常の習慣も含まれます。",
+      "session": 8
+    },
+    {
+      "id": 148,
+      "expression": "In modo sistematico （体系的に）",
+      "grammarNote": "体系的に",
+      "example": "Il problema deve essere affrontato in modo sistematico.",
+      "translation": "その問題は体系的に対処されるべきです。",
+      "session": 8
+    },
+    {
+      "id": 149,
+      "expression": "In ultima battuta （最後には）",
+      "grammarNote": "最後には",
+      "example": "In ultima battuta, la scelta spetterà al direttore.",
+      "translation": "最後には、その選択は部長に委ねられます。",
+      "session": 8
+    },
+    {
+      "id": 150,
+      "expression": "In via del tutto eccezionale （全く例外的に）",
+      "grammarNote": "全く例外的に",
+      "example": "In via del tutto eccezionale, l’evento si terrà a porte chiuse.",
+      "translation": "全く例外的に、そのイベントは非公開で行われます。",
+      "session": 8
+    },
+    {
+      "id": 151,
+      "expression": "Essere oggetto di +",
+      "grammarNote": "名詞（～の対象となる）",
+      "example": "La proposta è stata oggetto di un acceso dibattito parlamentare.",
+      "translation": "その提案は議会で激しい議論の対象となりました。",
+      "session": 8
+    },
+    {
+      "id": 152,
+      "expression": "Non lascia spazio a +",
+      "grammarNote": "名詞（～の余地を残さない）",
+      "example": "Il rapporto non lascia spazio a interpretazioni alternative.",
+      "translation": "その報告書は別の解釈の余地を残していません。",
+      "session": 8
+    },
+    {
+      "id": 153,
+      "expression": "Essere riconosciuto come +",
+      "grammarNote": "名詞（～として認められる）",
+      "example": "È riconosciuto come uno dei massimi esperti del settore.",
+      "translation": "彼はその分野の第一人者の一人として認められています。",
+      "session": 8
+    },
+    {
+      "id": 154,
+      "expression": "Andare oltre +",
+      "grammarNote": "名詞（～をはるかに超える）",
+      "example": "L’impatto della crisi va ben oltre l’ambito economico.",
+      "translation": "その危機の影響は経済分野をはるかに超えています。",
+      "session": 8
+    },
+    {
+      "id": 155,
+      "expression": "Essere il risultato di +",
+      "grammarNote": "名詞（～の結果である）",
+      "example": "La decisione finale è il risultato di un lungo processo negoziale.",
+      "translation": "最終決定は長い交渉過程の結果です。",
+      "session": 8
+    },
+    {
+      "id": 156,
+      "expression": "Non può prescindere da +",
+      "grammarNote": "名詞（～を抜きにしては考えられない）",
+      "example": "Un’analisi seria non può prescindere dai dati empirici.",
+      "translation": "真剣な分析は実証データを抜きにしては成り立ちません。",
+      "session": 8
+    },
+    {
+      "id": 157,
+      "expression": "Essere chiamato in causa （問題として取り上げられる）",
+      "grammarNote": "問題として取り上げられる",
+      "example": "Anche il sistema educativo è stato chiamato in causa.",
+      "translation": "教育制度も問題として取り上げられました。",
+      "session": 8
+    },
+    {
+      "id": 158,
+      "expression": "Dare luogo a +",
+      "grammarNote": "名詞（～を引き起こす）",
+      "example": "L’incidente ha dato luogo a numerose polemiche.",
+      "translation": "その事故は多くの論争を引き起こしました。",
+      "session": 8
+    },
+    {
+      "id": 159,
+      "expression": "Essere fonte di +",
+      "grammarNote": "名詞（～の原因となる）",
+      "example": "La mancanza di chiarezza è fonte di continui malintesi.",
+      "translation": "明確さの欠如は継続的な誤解の原因です。",
+      "session": 8
+    },
+    {
+      "id": 160,
+      "expression": "Andare nella direzione di +",
+      "grammarNote": "名詞（～の方向に進む）",
+      "example": "La riforma va nella direzione di una maggiore trasparenza.",
+      "translation": "その改革は、より高い透明性の方向に進んでいます。",
+      "session": 8
+    },
+    {
+      "id": 161,
+      "expression": "Non essere suffragato da +",
+      "grammarNote": "名詞（～によって裏付けられていない）",
+      "example": "L’ipotesi non è suffragata da prove concrete.",
+      "translation": "その仮説は具体的な証拠によって裏付けられていません。",
+      "session": 9
+    },
+    {
+      "id": 162,
+      "expression": "Essere indice rivelatore di +",
+      "grammarNote": "名詞（～を如実に示す）",
+      "example": "Il dato è indice rivelatore di un cambiamento strutturale.",
+      "translation": "そのデータは構造的変化を如実に示しています。",
+      "session": 9
+    },
+    {
+      "id": 163,
+      "expression": "Andare incontro a +",
+      "grammarNote": "名詞（～に直面する）",
+      "example": "Il settore va incontro a una fase di profonda trasformazione.",
+      "translation": "その分野は大きな変革期に直面しています。",
+      "session": 9
+    },
+    {
+      "id": 164,
+      "expression": "Essere destinato a rimanere +",
+      "grammarNote": "形容詞（～のままであり続ける）",
+      "example": "Il problema è destinato a rimanere irrisolto.",
+      "translation": "その問題は未解決のままであり続ける運命です。",
+      "session": 9
+    },
+    {
+      "id": 165,
+      "expression": "Porre seri interrogativi su +",
+      "grammarNote": "名詞（～に深刻な疑問を投げかける）",
+      "example": "La vicenda pone seri interrogativi sulla gestione delle risorse.",
+      "translation": "その出来事は資源管理に深刻な疑問を投げかけています。",
+      "session": 9
+    },
+    {
+      "id": 166,
+      "expression": "Essere sintomatico di +",
+      "grammarNote": "名詞（～を象徴している）",
+      "example": "Questo fenomeno è sintomatico di una crisi più ampia.",
+      "translation": "この現象は、より広範な危機を象徴しています。",
+      "session": 9
+    },
+    {
+      "id": 167,
+      "expression": "Non trovare riscontro in +",
+      "grammarNote": "名詞（～に裏付けを見いだせない）",
+      "example": "Le accuse non trovano riscontro nei fatti.",
+      "translation": "その告発は事実によって裏付けられていません。",
+      "session": 9
+    },
+    {
+      "id": 168,
+      "expression": "Essere chiamato a rispondere di +",
+      "grammarNote": "名詞（～について責任を問われる）",
+      "example": "Il dirigente è stato chiamato a rispondere delle proprie scelte.",
+      "translation": "その幹部は自らの判断について責任を問われました。",
+      "session": 9
+    },
+    {
+      "id": 169,
+      "expression": "Andare a scapito di +",
+      "grammarNote": "名詞（～を損なう）",
+      "example": "La rapidità non deve andare a scapito della qualità.",
+      "translation": "スピードは品質を損なってはなりません。",
+      "session": 9
+    },
+    {
+      "id": 170,
+      "expression": "Essere oggetto di revisione （見直しの対象となる）",
+      "grammarNote": "見直しの対象となる",
+      "example": "Il regolamento sarà oggetto di revisione nei prossimi mesi.",
+      "translation": "その規則は今後数か月で見直しの対象となります。",
+      "session": 9
+    },
+    {
+      "id": 171,
+      "expression": "Non essere esente da +",
+      "grammarNote": "名詞（～を免れていない）",
+      "example": "La proposta non è esente da criticità.",
+      "translation": "その提案には問題点がないわけではありません。",
+      "session": 9
+    },
+    {
+      "id": 172,
+      "expression": "Essere riconducibile in larga parte a +",
+      "grammarNote": "名詞（主に～に起因する）",
+      "example": "Il calo delle vendite è riconducibile in larga parte alla crisi globale.",
+      "translation": "売上減少は主に世界的危機に起因しています。",
+      "session": 9
+    },
+    {
+      "id": 173,
+      "expression": "Dare conto di +",
+      "grammarNote": "名詞（～を説明する）",
+      "example": "Il rapporto dà conto delle principali difficoltà riscontrate.",
+      "translation": "その報告書は主な問題点を説明しています。",
+      "session": 9
+    },
+    {
+      "id": 174,
+      "expression": "Essere funzionale a +",
+      "grammarNote": "名詞（～に資する）",
+      "example": "La misura è funzionale al rafforzamento del sistema.",
+      "translation": "その措置は制度強化に資するものです。",
+      "session": 9
+    },
+    {
+      "id": 175,
+      "expression": "Andare nella direzione opposta （逆方向に進む）",
+      "grammarNote": "逆方向に進む",
+      "example": "Questa scelta va nella direzione opposta rispetto agli obiettivi dichiarati.",
+      "translation": "この選択は、掲げられた目標とは逆方向に進んでいます。",
+      "session": 9
+    },
+    {
+      "id": 176,
+      "expression": "Alla prova dei fatti （事実に照らすと）",
+      "grammarNote": "事実に照らすと",
+      "example": "Alla prova dei fatti, la strategia si è rivelata inefficace.",
+      "translation": "事実に照らすと、その戦略は効果がないことが分かりました。",
+      "session": 9
+    },
+    {
+      "id": 177,
+      "expression": "In termini qualitativi （質的に見て）",
+      "grammarNote": "質的に見て",
+      "example": "In termini qualitativi, il servizio ha subito un netto miglioramento.",
+      "translation": "質的に見て、サービスは明確に改善しました。",
+      "session": 9
+    },
+    {
+      "id": 178,
+      "expression": "In termini quantitativi （量的に見て）",
+      "grammarNote": "量的に見て",
+      "example": "In termini quantitativi, i risultati restano inferiori alle attese.",
+      "translation": "量的に見て、成果は期待を下回っています。",
+      "session": 9
+    },
+    {
+      "id": 179,
+      "expression": "Nel lungo periodo （長期的には）",
+      "grammarNote": "長期的には",
+      "example": "Nel lungo periodo, gli effetti saranno più evidenti.",
+      "translation": "長期的には、その影響はより明確になるでしょう。",
+      "session": 9
+    },
+    {
+      "id": 180,
+      "expression": "Sul piano di +",
+      "grammarNote": "名詞（～の面では）",
+      "example": "Sul piano politico, la decisione è controversa.",
+      "translation": "政治的な面では、その決定は議論を呼んでいます。",
+      "session": 9
+    },
+    {
+      "id": 181,
+      "expression": "In chiave di +",
+      "grammarNote": "名詞（～の観点から）",
+      "example": "La riforma va letta in chiave di modernizzazione.",
+      "translation": "その改革は近代化の観点から読むべきです。",
+      "session": 10
+    },
+    {
+      "id": 182,
+      "expression": "Nel dettaglio （詳しく言えば）",
+      "grammarNote": "詳しく言えば",
+      "example": "Nel dettaglio, il piano prevede tre fasi operative.",
+      "translation": "詳しく言えば、その計画は 3 つの実行段階を想定しています。",
+      "session": 10
+    },
+    {
+      "id": 183,
+      "expression": "In termini concreti（具体的に言えば）",
+      "grammarNote": "具体的に言えば",
+      "example": "In termini concreti, ciò significa ridurre i costi.",
+      "translation": "具体的に言えば、それはコスト削減を意味します。",
+      "session": 10
+    },
+    {
+      "id": 184,
+      "expression": "A livello strutturale （構造的に）",
+      "grammarNote": "構造的に",
+      "example": "A livello strutturale, il sistema mostra gravi carenze.",
+      "translation": "構造的に見ると、その制度には深刻な欠陥があります。",
+      "session": 10
+    },
+    {
+      "id": 185,
+      "expression": "Nel quadro di +",
+      "grammarNote": "名詞（～の枠組みの中で）",
+      "example": "Nel quadro della riforma, sono previste nuove misure.",
+      "translation": "改革の枠組みの中で、新たな措置が予定されています。",
+      "session": 10
+    },
+    {
+      "id": 186,
+      "expression": "In prospettiva futura （将来を見据えて）",
+      "grammarNote": "将来を見据えて",
+      "example": "In prospettiva futura, sarà necessario investire di più.",
+      "translation": "将来を見据えて、さらなる投資が必要になります。",
+      "session": 10
+    },
+    {
+      "id": 187,
+      "expression": "Nel contesto attuale （現在の状況では）",
+      "grammarNote": "現在の状況では",
+      "example": "Nel contesto attuale, la prudenza è d’obbligo.",
+      "translation": "現在の状況では、慎重さが不可欠です。",
+      "session": 10
+    },
+    {
+      "id": 188,
+      "expression": "In maniera trasversale（横断的に）",
+      "grammarNote": "横断的に",
+      "example": "Il problema riguarda in maniera trasversale diversi settori.",
+      "translation": "その問題は複数の分野に横断的に関わっています。",
+      "session": 10
+    },
+    {
+      "id": 189,
+      "expression": "In termini complessivi （総合的に見て）",
+      "grammarNote": "総合的に見て",
+      "example": "In termini complessivi, il bilancio resta positivo.",
+      "translation": "総合的に見て、結果は依然として良好です。",
+      "session": 10
+    },
+    {
+      "id": 190,
+      "expression": " monte di +",
+      "grammarNote": "名詞（～の前段階で）",
+      "example": "Il problema nasce a monte del processo decisionale.",
+      "translation": "その問題は意思決定プロセスの前段階で生じています。",
+      "session": 10
+    },
+    {
+      "id": 191,
+      "expression": "A valledi +",
+      "grammarNote": "名詞（～の結果として）",
+      "example": "A valle delle verifiche, il progetto è stato approvato.",
+      "translation": "検証の結果、そのプロジェクトは承認されました。",
+      "session": 10
+    },
+    {
+      "id": 192,
+      "expression": "Nel segno di +",
+      "grammarNote": "名詞（～を象徴する形で）",
+      "example": "L’evento si è svolto nel segno della collaborazione.",
+      "translation": "そのイベントは協力を象徴する形で行われました。",
+      "session": 10
+    },
+    {
+      "id": 193,
+      "expression": "In chiusura （締めくくりに）",
+      "grammarNote": "締めくくりに",
+      "example": "In chiusura, il relatore ha riassunto i punti principali.",
+      "translation": "締めくくりに、講演者は要点をまとめました。",
+      "session": 10
+    },
+    {
+      "id": 194,
+      "expression": "Sullo sfondo（背景には）",
+      "grammarNote": "背景には",
+      "example": "Sullo sfondo resta una crisi di fiducia.",
+      "translation": "背景には信頼の危機が残っています。",
+      "session": 10
+    },
+    {
+      "id": 195,
+      "expression": "In ultima prospettiva （最終的な見通しでは）",
+      "grammarNote": "最終的な見通しでは",
+      "example": "In ultima prospettiva, il sistema dovrà essere riformato.",
+      "translation": "最終的な見通しでは、その制度は改革される必要があります。",
+      "session": 10
+    },
+    {
+      "id": 196,
+      "expression": "In termini normativi（法規的に見て）",
+      "grammarNote": "法規的に見て",
+      "example": "In termini normativi, la questione resta irrisolta.",
+      "translation": "法規的に見て、その問題は未解決のままです。",
+      "session": 10
+    },
+    {
+      "id": 197,
+      "expression": "Nel dibattito pubblico （公共の議論では）",
+      "grammarNote": "公共の議論では",
+      "example": "Nel dibattito pubblico, il tema è spesso semplificato.",
+      "translation": "公共の議論では、そのテーマはしばしば単純化されます。",
+      "session": 10
+    },
+    {
+      "id": 198,
+      "expression": "In senso critico （批判的に）",
+      "grammarNote": "批判的に",
+      "example": "Il fenomeno va analizzato in senso critico.",
+      "translation": "その現象は批判的に分析されるべきです。",
+      "session": 10
+    },
+    {
+      "id": 199,
+      "expression": "Nel tempo （時間の経過とともに）",
+      "grammarNote": "時間の経過とともに",
+      "example": "Nel tempo, la percezione del problema è cambiata.",
+      "translation": "時間の経過とともに、その問題の捉え方は変わりました。",
+      "session": 10
+    },
+    {
+      "id": 200,
+      "expression": "In ultima sintesi（最終的にまとめると）",
+      "grammarNote": "最終的にまとめると",
+      "example": "In ultima sintesi, emerge la necessità di un intervento strutturale.",
+      "translation": "最終的にまとめると、構造的な介入の必要性が浮かび上がります。",
+      "session": 10
+    },
+    {
+      "id": 201,
+      "expression": "Anche ammesso che +",
+      "grammarNote": "接続法（たとえ～だとしても）",
+      "example": "Anche ammesso che la proposta sia valida, restano seri problemi di attuazione.",
+      "translation": "たとえその提案が妥当だとしても、実行面には深刻な問題が残ります。",
+      "session": 11
+    },
+    {
+      "id": 202,
+      "expression": "Per quanto +",
+      "grammarNote": "接続法（どれほど～でも）",
+      "example": "Per quanto si cerchi di migliorare il sistema, alcuni limiti restano inevitabili.",
+      "translation": "どれほど制度を改善しようとしても、いくつかの限界は避けられません。",
+      "session": 11
+    },
+    {
+      "id": 203,
+      "expression": "Non reggere il confronto con +",
+      "grammarNote": "名詞（～と比べて見劣りする）",
+      "example": "Il prodotto non regge il confronto con quelli della concorrenza.",
+      "translation": "その製品は競合他社のものと比べて見劣りします。",
+      "session": 11
+    },
+    {
+      "id": 204,
+      "expression": "Essere ben lungi dal +",
+      "grammarNote": "不定詞（～とはほど遠い）",
+      "example": "La situazione è ben lungi dal migliorare.",
+      "translation": "状況は改善するにはほど遠いです。",
+      "session": 11
+    },
+    {
+      "id": 205,
+      "expression": "Non toglie che +",
+      "grammarNote": "接続法（だからといって～ではない）",
+      "example": "Il progetto è costoso, ma ciò non toglie che sia necessario.",
+      "translation": "そのプロジェクトは高額ですが、だからといって不要というわけではありません。",
+      "session": 11
+    },
+    {
+      "id": 206,
+      "expression": "Pur +",
+      "grammarNote": "動詞（～ではあるが）",
+      "example": "Pur riconoscendo i progressi compiuti, restano molte criticità.",
+      "translation": "進展があったことは認めつつも、多くの問題点が残っています。",
+      "session": 11
+    },
+    {
+      "id": 207,
+      "expression": "Non tanto per +",
+      "grammarNote": "名詞",
+      "example": "La protesta è nata non tanto per i costi quanto per la mancanza di trasparenza.",
+      "translation": "その抗議はコストよりも、むしろ透明性の欠如によって起こりました。",
+      "session": 11
+    },
+    {
+      "id": 208,
+      "expression": "Essere in contrasto con +",
+      "grammarNote": "名詞（～と矛盾する）",
+      "example": "La decisione è in contrasto con i principi dichiarati.",
+      "translation": "その決定は掲げられた原則と矛盾しています。",
+      "session": 11
+    },
+    {
+      "id": 209,
+      "expression": "Non si tratta di +",
+      "grammarNote": "名詞（～の問題ではない）",
+      "example": "Non si tratta di una scelta ideologica, ma di una necessità pratica.",
+      "translation": "それは思想的な選択の問題ではなく、実務上の必要性です。",
+      "session": 11
+    },
+    {
+      "id": 210,
+      "expression": "Essere tutt’altro che +",
+      "grammarNote": "形容詞（決して～ではない）",
+      "example": "La soluzione proposta è tutt’altro che semplice.",
+      "translation": "提案された解決策は決して簡単ではありません。",
+      "session": 11
+    },
+    {
+      "id": 211,
+      "expression": "Non può essere ridotto a +",
+      "grammarNote": "名詞（～に矮小化できない）",
+      "example": "Il problema non può essere ridotto a una questione tecnica.",
+      "translation": "その問題は単なる技術的な問題に矮小化できません。",
+      "session": 11
+    },
+    {
+      "id": 212,
+      "expression": "Anziché +",
+      "grammarNote": "不定詞／名詞（～する代わりに）",
+      "example": "Anziché concentrarsi sui sintomi, occorre affrontare le cause.",
+      "translation": "症状に注目する代わりに、原因に取り組む必要があります。",
+      "session": 11
+    },
+    {
+      "id": 213,
+      "expression": "Non per questo +",
+      "grammarNote": "接続法（それでもなお～ではない）",
+      "example": "La strada è difficile, ma non per questo dobbiamo rinunciare.",
+      "translation": "道のりは険しいですが、それでも諦めるべきではありません。",
+      "session": 11
+    },
+    {
+      "id": 214,
+      "expression": "Essere incompatibile con +",
+      "grammarNote": "名詞（～と両立しない）",
+      "example": "Questo comportamento è incompatibile con il ruolo che ricopre.",
+      "translation": "この行動は、彼が担っている役割と両立しません。",
+      "session": 11
+    },
+    {
+      "id": 215,
+      "expression": "Non andare oltre +",
+      "grammarNote": "名詞（～を超えない）",
+      "example": "La riforma non è andata oltre dichiarazioni di principio.",
+      "translation": "その改革は理念表明を超えるものではありませんでした。",
+      "session": 11
+    },
+    {
+      "id": 216,
+      "expression": "Benché +",
+      "grammarNote": "接続法（～ではあるが）",
+      "example": "Benché i dati siano incoraggianti, è presto per trarre conclusioni.",
+      "translation": "データは心強いものの、結論を出すにはまだ早いです。",
+      "session": 11
+    },
+    {
+      "id": 217,
+      "expression": "Essere destinato a scontrarsi con +",
+      "grammarNote": "名詞（～に直面せざるを得ない）",
+      "example": "Il piano è destinato a scontrarsi con forti resistenze.",
+      "translation": "その計画は強い抵抗に直面せざるを得ません。",
+      "session": 11
+    },
+    {
+      "id": 218,
+      "expression": "Non è priva di +",
+      "grammarNote": "名詞（～がないわけではない）",
+      "example": "La proposta non è priva di aspetti problematici.",
+      "translation": "その提案には問題点がないわけではありません。",
+      "session": 11
+    },
+    {
+      "id": 219,
+      "expression": "Al di là di +",
+      "grammarNote": "名詞（～とは別に／～を超えて）",
+      "example": "Al di là delle divergenze, occorre trovare un punto d’intesa.",
+      "translation": "意見の相違とは別に、合意点を見つける必要があります。",
+      "session": 11
+    },
+    {
+      "id": 220,
+      "expression": "Essere chiamato a misurarsi con +",
+      "grammarNote": "名詞（～と向き合うことを求められる）",
+      "example": "Il governo è chiamato a misurarsi con una crisi complessa.",
+      "translation": "政府は複雑な危機と向き合うことを求められています。",
+      "session": 11
+    },
+    {
+      "id": 221,
+      "expression": "A costo di +",
+      "grammarNote": "不定詞（～してでも）",
+      "example": "Bisogna agire subito, a costo di commettere errori.",
+      "translation": "誤りを犯してでも、すぐに行動する必要があります。",
+      "session": 12
+    },
+    {
+      "id": 222,
+      "expression": "Non fare giustizia a +",
+      "grammarNote": "名詞（～を正当に評価していない）",
+      "example": "Questa descrizione non fa giustizia alla complessità del fenomeno.",
+      "translation": "この説明は、その現象の複雑さを正当に評価していません。",
+      "session": 12
+    },
+    {
+      "id": 223,
+      "expression": "Essere ben diverso da +",
+      "grammarNote": "名詞（～とは全く異なる）",
+      "example": "Il risultato finale è ben diverso da quanto previsto.",
+      "translation": "最終結果は予想とは全く異なります。",
+      "session": 12
+    },
+    {
+      "id": 224,
+      "expression": "Non poter essere ignorato （無視できない）",
+      "grammarNote": "無視できない",
+      "example": "Questo fattore non può essere ignorato nel dibattito.",
+      "translation": "この要因は議論の中で無視できません。",
+      "session": 12
+    },
+    {
+      "id": 225,
+      "expression": "Essere tutt’uno con +",
+      "grammarNote": "名詞（～と一体である）",
+      "example": "La crescita economica è tutt’uno con lo sviluppo sociale.",
+      "translation": "経済成長は社会発展と一体のものです。",
+      "session": 12
+    },
+    {
+      "id": 226,
+      "expression": "Dettociò （そうは言っても）",
+      "grammarNote": "そうは言っても",
+      "example": "Detto ciò, resta la necessità di intervenire rapidamente.",
+      "translation": "そうは言っても、迅速に対応する必要があります。",
+      "session": 12
+    },
+    {
+      "id": 227,
+      "expression": "In altri termini（別の言い方をすれば）",
+      "grammarNote": "別の言い方をすれば",
+      "example": "In altri termini, la responsabilità è condivisa.",
+      "translation": "別の言い方をすれば、責任は共有されています。",
+      "session": 12
+    },
+    {
+      "id": 228,
+      "expression": "Nei limiti del possibile （可能な範囲で）",
+      "grammarNote": "可能な範囲で",
+      "example": "Nei limiti del possibile, cercheremo di ridurre l’impatto.",
+      "translation": "可能な範囲で、その影響を抑えるよう努めます。",
+      "session": 12
+    },
+    {
+      "id": 229,
+      "expression": " conti fatti（結局のところ）",
+      "grammarNote": "結局のところ",
+      "example": "A conti fatti, la scelta si è rivelata corretta.",
+      "translation": "結局のところ、その選択は正しかったと分かりました。",
+      "session": 12
+    },
+    {
+      "id": 230,
+      "expression": "In buona sostanza （要するに）",
+      "grammarNote": "要するに",
+      "example": "In buona sostanza, il problema resta irrisolto.",
+      "translation": "要するに、その問題は未解決のままです。",
+      "session": 12
+    },
+    {
+      "id": 231,
+      "expression": " ben guardare （よく見てみると）",
+      "grammarNote": "よく見てみると",
+      "example": "A ben guardare, emergono numerose contraddizioni.",
+      "translation": "よく見てみると、多くの矛盾が浮かび上がります。",
+      "session": 12
+    },
+    {
+      "id": 232,
+      "expression": "Per contro （それに対して）",
+      "grammarNote": "それに対して",
+      "example": "Per contro, i costi continuano ad aumentare.",
+      "translation": "それに対して、コストは増え続けています。",
+      "session": 12
+    },
+    {
+      "id": 233,
+      "expression": "In linea generale （概して）",
+      "grammarNote": "概して",
+      "example": "In linea generale, il consenso resta elevato.",
+      "translation": "概して、支持は依然として高いままです。",
+      "session": 12
+    },
+    {
+      "id": 234,
+      "expression": "In misura diversa （程度の差はあれ）",
+      "grammarNote": "程度の差はあれ",
+      "example": "In misura diversa, tutti i settori sono stati colpiti.",
+      "translation": "程度の差はあれ、すべての分野が影響を受けました。",
+      "session": 12
+    },
+    {
+      "id": 235,
+      "expression": "In ultima analisi（突き詰めれば）",
+      "grammarNote": "突き詰めれば",
+      "example": "In ultima analisi, si tratta di una scelta politica.",
+      "translation": "突き詰めれば、それは政治的な選択です。",
+      "session": 12
+    },
+    {
+      "id": 236,
+      "expression": "In maniera tutt’altro che +",
+      "grammarNote": "形容詞（決して～でない形で）",
+      "example": "La questione è stata gestita in maniera tutt’altro che trasparente.",
+      "translation": "その問題は決して透明とは言えない形で扱われました。",
+      "session": 12
+    },
+    {
+      "id": 237,
+      "expression": "In un’ottica di +",
+      "grammarNote": "名詞（～の観点で）",
+      "example": "In un’ottica di lungo periodo, la scelta appare sensata.",
+      "translation": "長期的な観点で見ると、その選択は妥当です。",
+      "session": 12
+    },
+    {
+      "id": 238,
+      "expression": "Al tempo stesso（同時に）",
+      "grammarNote": "同時に",
+      "example": "La misura è efficace, ma al tempo stesso controversa.",
+      "translation": "その措置は効果的である一方、議論の余地もあります。",
+      "session": 12
+    },
+    {
+      "id": 239,
+      "expression": "In un certo qual modo （ある意味で）",
+      "grammarNote": "ある意味で",
+      "example": "In un certo qual modo, la crisi ha accelerato il cambiamento.",
+      "translation": "ある意味で、その危機は変化を加速させました。",
+      "session": 12
+    },
+    {
+      "id": 240,
+      "expression": "In nome del +",
+      "grammarNote": "名詞（～の名の下に）",
+      "example": "In nome del progresso, sono stati fatti molti sacrifici.",
+      "translation": "進歩の名の下に、多くの犠牲が払われました。",
+      "session": 12
+    },
+    {
+      "id": 241,
+      "expression": "In via di principio （原則的には）",
+      "grammarNote": "原則的には",
+      "example": "In via di principio, la proposta è condivisibile.",
+      "translation": "原則的には、その提案は賛同できます。",
+      "session": 13
+    },
+    {
+      "id": 242,
+      "expression": "In modo esplicito （明確に）",
+      "grammarNote": "明確に",
+      "example": "Il problema è stato sollevato in modo esplicito.",
+      "translation": "その問題は明確に提起されました。",
+      "session": 13
+    },
+    {
+      "id": 243,
+      "expression": "In forma più o meno marcata （多かれ少なかれ）",
+      "grammarNote": "多かれ少なかれ",
+      "example": "Il fenomeno si manifesta in forma più o meno marcata.",
+      "translation": "その現象は多かれ少なかれ現れます。",
+      "session": 13
+    },
+    {
+      "id": 244,
+      "expression": "In un quadro più ampio （より広い枠組みで）",
+      "grammarNote": "より広い枠組みで",
+      "example": "La questione va inserita in un quadro più ampio.",
+      "translation": "その問題は、より広い枠組みで捉える必要があります。",
+      "session": 13
+    },
+    {
+      "id": 245,
+      "expression": "In via subordinata （副次的に）",
+      "grammarNote": "副次的に",
+      "example": "In via subordinata, verranno valutate altre opzioni.",
+      "translation": "副次的に、他の選択肢も検討されます。",
+      "session": 13
+    },
+    {
+      "id": 246,
+      "expression": "A ogni modo （いずれにせよ）",
+      "grammarNote": "いずれにせよ",
+      "example": "A ogni modo, la decisione va presa entro oggi.",
+      "translation": "いずれにせよ、その決定は今日中に下されなければなりません。",
+      "session": 13
+    },
+    {
+      "id": 247,
+      "expression": "Nel caso specifico （今回のケースでは）",
+      "grammarNote": "今回のケースでは",
+      "example": "Nel caso specifico, la procedura è stata rispettata.",
+      "translation": "今回のケースでは、手続きは守られました。",
+      "session": 13
+    },
+    {
+      "id": 248,
+      "expression": "In un secondo momento （後になって）",
+      "grammarNote": "後になって",
+      "example": "In un secondo momento, sono emerse nuove informazioni.",
+      "translation": "後になって、新たな情報が明らかになりました。",
+      "session": 13
+    },
+    {
+      "id": 249,
+      "expression": "In ultima ratio （最後の手段として）",
+      "grammarNote": "最後の手段として",
+      "example": "In ultima ratio, si potrà ricorrere a misure straordinarie.",
+      "translation": "最後の手段として、特別措置に頼ることができます。",
+      "session": 13
+    },
+    {
+      "id": 250,
+      "expression": "Nel complesso dei fatti （事実全体を見ると）",
+      "grammarNote": "事実全体を見ると",
+      "example": "Nel complesso dei fatti, la ricostruzione appare credibile.",
+      "translation": "事実全体を見ると、その説明は信頼できるものです。",
+      "session": 13
+    },
+    {
+      "id": 251,
+      "expression": "Giungere alla conclusione che +",
+      "grammarNote": "接続法（～という結論に至る）",
+      "example": "Dopo un’analisi approfondita, siamo giunti alla conclusione che la riforma sia necessaria.",
+      "translation": "綿密な分析の結果、その改革が必要だという結論に至りました。",
+      "session": 13
+    },
+    {
+      "id": 252,
+      "expression": "Essere tale da +",
+      "grammarNote": "不定詞（～するほどのものである）",
+      "example": "La situazione è tale da richiedere un intervento immediato.",
+      "translation": "その状況は即時の対応を必要とするほど深刻です。",
+      "session": 13
+    },
+    {
+      "id": 253,
+      "expression": "Lasciare supporre che +",
+      "grammarNote": "接続法（～だと推測させる）",
+      "example": "I dati lasciano supporre che la tendenza sia destinata a continuare.",
+      "translation": "データはその傾向が続くことを示唆しています。",
+      "session": 13
+    },
+    {
+      "id": 254,
+      "expression": "Essere sufficiente a +",
+      "grammarNote": "不定詞（～するのに十分である）",
+      "example": "Questa misura non è sufficiente a risolvere il problema strutturale.",
+      "translation": "この措置だけでは構造的な問題を解決するには不十分です。",
+      "session": 13
+    },
+    {
+      "id": 255,
+      "expression": "Portare a ritenere che +",
+      "grammarNote": "接続法（～だと考えさせる）",
+      "example": "L’esperienza maturata porta a ritenere che la cautela sia indispensabile.",
+      "translation": "これまでの経験から、慎重さが不可欠だと考えられます。",
+      "session": 13
+    },
+    {
+      "id": 256,
+      "expression": "Essere degno di +",
+      "grammarNote": "名詞（～に値する）",
+      "example": "Il progetto è degno di attenzione per la sua originalità.",
+      "translation": "そのプロジェクトは独創性の点で注目に値します。",
+      "session": 13
+    },
+    {
+      "id": 257,
+      "expression": "Non essere tale da +",
+      "grammarNote": "不定詞（～するほどではない）",
+      "example": "Il cambiamento non è tale da modificare l’equilibrio generale.",
+      "translation": "その変化は全体の均衡を変えるほどのものではありません。",
+      "session": 13
+    },
+    {
+      "id": 258,
+      "expression": "Indurre a +",
+      "grammarNote": "不定詞（～する気にさせる）",
+      "example": "La situazione induce a riflettere sulle priorità future.",
+      "translation": "その状況は将来の優先事項について考えさせます。",
+      "session": 13
+    },
+    {
+      "id": 259,
+      "expression": "Essere indicativo di +",
+      "grammarNote": "名詞（～を示す指標である）",
+      "example": "Il dato è indicativo di un cambiamento in atto.",
+      "translation": "その数値は進行中の変化を示す指標です。",
+      "session": 13
+    },
+    {
+      "id": 260,
+      "expression": "Essere suscettibile di miglioramento （改善の余地がある）",
+      "grammarNote": "改善の余地がある",
+      "example": "Il sistema attuale è suscettibile di miglioramento.",
+      "translation": "現在の制度には改善の余地があります。",
+      "session": 13
+    },
+    {
+      "id": 261,
+      "expression": "Giustificare il fatto che +",
+      "grammarNote": "接続法（～であることを正当化する）",
+      "example": "Nulla giustifica il fatto che vengano ignorate tali raccomandazioni.",
+      "translation": "そのような勧告が無視されることを正当化するものは何もありません。",
+      "session": 14
+    },
+    {
+      "id": 262,
+      "expression": "Non essere in grado di +",
+      "grammarNote": "不定詞（～できない）",
+      "example": "Il sistema non è in grado di garantire risultati stabili.",
+      "translation": "その制度は安定した成果を保証できていません。",
+      "session": 14
+    },
+    {
+      "id": 263,
+      "expression": "Essere compatibile con +",
+      "grammarNote": "名詞（～と両立する）",
+      "example": "La proposta è compatibile con le risorse disponibili.",
+      "translation": "その提案は利用可能な資源と両立します。",
+      "session": 14
+    },
+    {
+      "id": 264,
+      "expression": "Condurre a +",
+      "grammarNote": "名詞（～という結果をもたらす）",
+      "example": "Questa scelta potrebbe condurre a uno scenario critico.",
+      "translation": "この選択は深刻な状況を招く可能性があります。",
+      "session": 14
+    },
+    {
+      "id": 265,
+      "expression": "Non essere autorizzato a +",
+      "grammarNote": "不定詞（～する正当性を与えない）",
+      "example": "Questo errore non autorizza a mettere in dubbio l’intero progetto.",
+      "translation": "この誤りが、プロジェクト全体を疑う正当性を与えるわけではありません。",
+      "session": 14
+    },
+    {
+      "id": 266,
+      "expression": "Essere degno di nota（注目に値する）",
+      "grammarNote": "注目に値する",
+      "example": "È degno di nota il miglioramento registrato negli ultimi mesi.",
+      "translation": "ここ数か月で記録された改善は注目に値します。",
+      "session": 14
+    },
+    {
+      "id": 267,
+      "expression": "Far propendere per +",
+      "grammarNote": "名詞（～の方が妥当だと思わせる）",
+      "example": "Questi elementi fanno propendere per una soluzione prudente.",
+      "translation": "これらの要素は慎重な解決策が妥当だと思わせます。",
+      "session": 14
+    },
+    {
+      "id": 268,
+      "expression": "Non essere suffragato da fatti （事実に裏付けられていない）",
+      "grammarNote": "事実に裏付けられていない",
+      "example": "Il timore espresso non è suffragato da fatti concreti.",
+      "translation": "表明された懸念は具体的な事実に裏付けられていません。",
+      "session": 14
+    },
+    {
+      "id": 269,
+      "expression": "Essere sintesi di +",
+      "grammarNote": "名詞（～の集約である）",
+      "example": "Il documento finale è sintesi di posizioni diverse.",
+      "translation": "最終文書はさまざまな立場の集約です。",
+      "session": 14
+    },
+    {
+      "id": 270,
+      "expression": "Lasciare aperta la possibilità che +",
+      "grammarNote": "接続法（～の可能性を残す）",
+      "example": "La decisione lascia aperta la possibilità che il piano venga modificato.",
+      "translation": "その決定は、計画が修正される可能性を残しています。",
+      "session": 14
+    },
+    {
+      "id": 271,
+      "expression": "Non essere da sottovalutare （軽視すべきでない）",
+      "grammarNote": "軽視すべきでない",
+      "example": "L’impatto sociale non è da sottovalutare.",
+      "translation": "社会的影響は軽視すべきではありません。",
+      "session": 14
+    },
+    {
+      "id": 272,
+      "expression": "Portare a una valutazione di +",
+      "grammarNote": "名詞（～という評価につながる）",
+      "example": "L’insieme dei dati porta a una valutazione positiva.",
+      "translation": "データ全体は前向きな評価につながります。",
+      "session": 14
+    },
+    {
+      "id": 273,
+      "expression": "Essere tale da giustificare +",
+      "grammarNote": "名詞（～を正当化するほどである）",
+      "example": "Il rischio è tale da giustificare misure preventive.",
+      "translation": "そのリスクは予防措置を正当化するほどのものです。",
+      "session": 14
+    },
+    {
+      "id": 274,
+      "expression": "Non essere privo di fondamento （根拠がないわけではない）",
+      "grammarNote": "根拠がないわけではない",
+      "example": "La critica non è priva di fondamento.",
+      "translation": "その批判には一定の根拠があります。",
+      "session": 14
+    },
+    {
+      "id": 275,
+      "expression": "Costituire un elemento chiave （重要な要素を成す）",
+      "grammarNote": "重要な要素を成す",
+      "example": "La fiducia reciproca costituisce un elemento chiave del processo.",
+      "translation": "相互の信頼は、そのプロセスの重要な要素を成しています。",
+      "session": 14
+    },
+    {
+      "id": 276,
+      "expression": "Alla luce di quanto detto （以上を踏まえると）",
+      "grammarNote": "以上を踏まえると",
+      "example": "Alla luce di quanto detto, è evidente la necessità di un cambiamento.",
+      "translation": "以上を踏まえると、変化の必要性は明らかです。",
+      "session": 14
+    },
+    {
+      "id": 277,
+      "expression": "In conclusione （結論として）",
+      "grammarNote": "結論として",
+      "example": "In conclusione, il bilancio complessivo è positivo.",
+      "translation": "結論として、全体の評価は前向きです。",
+      "session": 14
+    },
+    {
+      "id": 278,
+      "expression": "Tutto considerato （すべてを考慮すると）",
+      "grammarNote": "すべてを考慮すると",
+      "example": "Tutto considerato, la scelta appare ragionevole.",
+      "translation": "すべてを考慮すると、その選択は妥当だと思われます。",
+      "session": 14
+    },
+    {
+      "id": 279,
+      "expression": "Nel complesso （総合的に見て）",
+      "grammarNote": "総合的に見て",
+      "example": "Nel complesso, la situazione resta sotto controllo.",
+      "translation": "総合的に見て、状況は依然として管理下にあります。",
+      "session": 14
+    },
+    {
+      "id": 280,
+      "expression": "In definitiva （最終的には）",
+      "grammarNote": "最終的には",
+      "example": "In definitiva, spetta al legislatore intervenire.",
+      "translation": "最終的には、立法者が介入すべきです。",
+      "session": 14
+    },
+    {
+      "id": 281,
+      "expression": "A conti fatti（結局のところ）",
+      "grammarNote": "結局のところ",
+      "example": "A conti fatti, i benefici superano i costi.",
+      "translation": "結局のところ、利益はコストを上回ります。",
+      "session": 15
+    },
+    {
+      "id": 282,
+      "expression": "Nel lungo periodo （長期的には）",
+      "grammarNote": "長期的には",
+      "example": "Nel lungo periodo, gli effetti saranno più evidenti.",
+      "translation": "長期的には、その効果はより明確になるでしょう。",
+      "session": 15
+    },
+    {
+      "id": 283,
+      "expression": "In ultima istanza （最終段階では）",
+      "grammarNote": "最終段階では",
+      "example": "In ultima istanza, la responsabilità è politica.",
+      "translation": "最終段階では、責任は政治的なものです。",
+      "session": 15
+    },
+    {
+      "id": 284,
+      "expression": "Alla prova dei numeri （数字で見ると）",
+      "grammarNote": "数字で見ると",
+      "example": "Alla prova dei numeri, la crescita risulta modesta.",
+      "translation": "数字で見ると、その成長は控えめです。",
+      "session": 15
+    },
+    {
+      "id": 285,
+      "expression": "Nel merito della questione （問題の本質として）",
+      "grammarNote": "問題の本質として",
+      "example": "Nel merito della questione, restano nodi irrisolti.",
+      "translation": "問題の本質として、未解決の課題が残っています。",
+      "session": 15
+    },
+    {
+      "id": 286,
+      "expression": "In ultima analisi（突き詰めれば）",
+      "grammarNote": "突き詰めれば",
+      "example": "In ultima analisi, si tratta di una scelta di valori.",
+      "translation": "突き詰めれば、それは価値観の選択です。",
+      "session": 15
+    },
+    {
+      "id": 287,
+      "expression": "Per tirare le somme （総括すると）",
+      "grammarNote": "総括すると",
+      "example": "Per tirare le somme, l’esperimento ha dato risultati contrastanti.",
+      "translation": "総括すると、その実験は賛否両論の結果をもたらしました。",
+      "session": 15
+    },
+    {
+      "id": 288,
+      "expression": "In estrema sintesi（ごく簡潔に言えば）",
+      "grammarNote": "ごく簡潔に言えば",
+      "example": "In estrema sintesi, la riforma è inevitabile.",
+      "translation": "ごく簡潔に言えば、その改革は避けられません。",
+      "session": 15
+    },
+    {
+      "id": 289,
+      "expression": "In ultima battuta （最終的には）",
+      "grammarNote": "最終的には",
+      "example": "In ultima battuta, prevarrà una logica di compromesso.",
+      "translation": "最終的には、妥協の論理が勝るでしょう。",
+      "session": 15
+    },
+    {
+      "id": 290,
+      "expression": "Nel complesso dei fattori （諸要因を総合すると）",
+      "grammarNote": "諸要因を総合すると",
+      "example": "Nel complesso dei fattori, il rischio appare contenuto.",
+      "translation": "諸要因を総合すると、リスクは限定的に見えます。",
+      "session": 15
+    },
+    {
+      "id": 291,
+      "expression": "In chiusura （締めくくりに）",
+      "grammarNote": "締めくくりに",
+      "example": "In chiusura, è stato ribadito l’impegno comune.",
+      "translation": "締めくくりに、共通の取り組みが再確認されました。",
+      "session": 15
+    },
+    {
+      "id": 292,
+      "expression": "A ben vedere （よく考えてみると）",
+      "grammarNote": "よく考えてみると",
+      "example": "A ben vedere, l’alternativa non è praticabile.",
+      "translation": "よく考えてみると、その代替案は現実的ではありません。",
+      "session": 15
+    },
+    {
+      "id": 293,
+      "expression": "Alla fine dei conti（最終的には）",
+      "grammarNote": "最終的には",
+      "example": "Alla fine dei conti, conta il risultato ottenuto.",
+      "translation": "最終的には、得られた結果が重要です。",
+      "session": 15
+    },
+    {
+      "id": 294,
+      "expression": "In prospettiva （将来的には）",
+      "grammarNote": "将来的には",
+      "example": "In prospettiva, saranno necessari nuovi interventi.",
+      "translation": "将来的には、新たな対応が必要になるでしょう。",
+      "session": 15
+    },
+    {
+      "id": 295,
+      "expression": "In ultima prospettiva （最終的な見通しでは）",
+      "grammarNote": "最終的な見通しでは",
+      "example": "In ultima prospettiva, il sistema dovrà essere rivisto.",
+      "translation": "最終的な見通しでは、その制度は見直される必要があります。",
+      "session": 15
+    },
+    {
+      "id": 296,
+      "expression": "Nel complesso delle valutazioni （評価全体として）",
+      "grammarNote": "評価全体として",
+      "example": "Nel complesso delle valutazioni, il giudizio resta positivo.",
+      "translation": "評価全体として、判断は前向きなままです。",
+      "session": 15
+    },
+    {
+      "id": 297,
+      "expression": "In buona sostanza （要するに）",
+      "grammarNote": "要するに",
+      "example": "In buona sostanza, la questione rimane aperta.",
+      "translation": "要するに、その問題は未解決のままです。",
+      "session": 15
+    },
+    {
+      "id": 298,
+      "expression": "In sintesi estrema （極端にまとめると）",
+      "grammarNote": "極端にまとめると",
+      "example": "In sintesi estrema, serve una decisione politica.",
+      "translation": "極端にまとめると、政治的決断が必要です。",
+      "session": 15
+    },
+    {
+      "id": 299,
+      "expression": "In conclusione dei fatti （事実を踏まえた結論として）",
+      "grammarNote": "事実を踏まえた結論として",
+      "example": "In conclusione dei fatti, le critiche appaiono fondate.",
+      "translation": "事実を踏まえた結論として、その批判は妥当だと思われます。",
+      "session": 15
+    },
+    {
+      "id": 300,
+      "expression": "Per concludere （最後に）",
+      "grammarNote": "最後に",
+      "example": "Per concludere, è indispensabile mantenere una visione d’insieme.",
+      "translation": "最後に、全体的な視点を保つことが不可欠です。",
+      "session": 15
+    },
+    {
+      "id": 301,
+      "expression": "Piuttosto che +",
+      "grammarNote": "不定詞／名詞（～するよりむしろ）",
+      "example": "Piuttosto che rinviare ancora, è meglio prendere una decisione chiara.",
+      "translation": "さらに延期するより、明確な決断を下すほうがよいです。",
+      "session": 16
+    },
+    {
+      "id": 302,
+      "expression": "Non meno di +",
+      "grammarNote": "数量／名詞（～にも及ぶ）",
+      "example": "Il progetto ha richiesto non meno di tre anni di lavoro.",
+      "translation": "そのプロジェクトには 3 年にも及ぶ作業が必要でした。",
+      "session": 16
+    },
+    {
+      "id": 303,
+      "expression": "Ben più di +",
+      "grammarNote": "数量／名詞（～をはるかに超える）",
+      "example": "I costi sono ben più di quanto inizialmente previsto.",
+      "translation": "コストは当初の予想をはるかに超えています。",
+      "session": 16
+    },
+    {
+      "id": 304,
+      "expression": "Essere superiore a +",
+      "grammarNote": "名詞（～より優れている）",
+      "example": "Questo metodo è superiore a quello tradizionale sotto molti aspetti.",
+      "translation": "この方法は多くの点で従来の方法より優れています。",
+      "session": 16
+    },
+    {
+      "id": 305,
+      "expression": "Non tanto X quanto Y（X というより Y）",
+      "grammarNote": "X というより Y",
+      "example": "La sfida non è tanto tecnica quanto culturale.",
+      "translation": "その課題は技術的というより文化的なものです。",
+      "session": 16
+    },
+    {
+      "id": 306,
+      "expression": "Essere ben lontano da +",
+      "grammarNote": "名詞／不定詞（～からは程遠い）",
+      "example": "Il risultato è ben lontano dalle aspettative iniziali.",
+      "translation": "結果は当初の期待からは程遠いものです。",
+      "session": 16
+    },
+    {
+      "id": 307,
+      "expression": "Nulla a che vedere con +",
+      "grammarNote": "名詞（～とは全く関係がない）",
+      "example": "Questo approccio non ha nulla a che vedere con quello precedente.",
+      "translation": "このアプローチは以前のものとは全く関係がありません。",
+      "session": 16
+    },
+    {
+      "id": 308,
+      "expression": "Essere paragonabile a +",
+      "grammarNote": "名詞（～に匹敵する）",
+      "example": "L’impatto mediatico è paragonabile a quello di una crisi nazionale.",
+      "translation": "メディアへの影響は国家的危機に匹敵します。",
+      "session": 16
+    },
+    {
+      "id": 309,
+      "expression": "Distinguersi per +",
+      "grammarNote": "名詞（～で際立つ）",
+      "example": "L’azienda si distingue per la qualità del servizio clienti.",
+      "translation": "その企業は顧客サービスの質で際立っています。",
+      "session": 16
+    },
+    {
+      "id": 310,
+      "expression": "Fare la differenza （決定的な違いを生む）",
+      "grammarNote": "決定的な違いを生む",
+      "example": "In questo contesto, la comunicazione fa davvero la differenza.",
+      "translation": "この状況では、コミュニケーションが本当に決定的な違いを生みます。",
+      "session": 16
+    },
+    {
+      "id": 311,
+      "expression": "Essere in netto contrasto con +",
+      "grammarNote": "名詞（～と明確に対立する）",
+      "example": "La misura è in netto contrasto con le promesse elettorali.",
+      "translation": "その措置は選挙公約と明確に対立しています。",
+      "session": 16
+    },
+    {
+      "id": 312,
+      "expression": "Non avere eguali（比類がない）",
+      "grammarNote": "比類がない",
+      "example": "La portata dell’evento non ha eguali nella storia recente.",
+      "translation": "その出来事の規模は近年の歴史に比類がありません。",
+      "session": 16
+    },
+    {
+      "id": 313,
+      "expression": "Essere ben diverso da +",
+      "grammarNote": "名詞（～とは全く異なる）",
+      "example": "Il contesto attuale è ben diverso da quello di dieci anni fa.",
+      "translation": "現在の状況は 10 年前とは全く異なります。",
+      "session": 16
+    },
+    {
+      "id": 314,
+      "expression": "Più che altro（どちらかと言えば）",
+      "grammarNote": "どちらかと言えば",
+      "example": "Si tratta più che altro di un problema di metodo.",
+      "translation": "それはどちらかと言えば方法の問題です。",
+      "session": 16
+    },
+    {
+      "id": 315,
+      "expression": "Fare emergere +",
+      "grammarNote": "名詞（～を浮き彫りにする）",
+      "example": "Il dibattito ha fatto emergere profonde divergenze.",
+      "translation": "その議論は深刻な相違点を浮き彫りにしました。",
+      "session": 16
+    },
+    {
+      "id": 316,
+      "expression": "Essere nettamente inferiore a +",
+      "grammarNote": "名詞（～より明らかに劣る）",
+      "example": "Il rendimento è nettamente inferiore alle aspettative.",
+      "translation": "成果は期待より明らかに劣っています。",
+      "session": 16
+    },
+    {
+      "id": 317,
+      "expression": "Non essere minimamente +",
+      "grammarNote": "形容詞（全く～でない）",
+      "example": "La questione non è minimamente risolta.",
+      "translation": "その問題は全く解決されていません。",
+      "session": 16
+    },
+    {
+      "id": 318,
+      "expression": "Essere agli antipodi di +",
+      "grammarNote": "名詞（～と正反対である）",
+      "example": "Le due posizioni sono agli antipodi.",
+      "translation": "その 2 つの立場は正反対です。",
+      "session": 16
+    },
+    {
+      "id": 319,
+      "expression": "Non reggere il paragone con +",
+      "grammarNote": "名詞（～と比較に耐えない）",
+      "example": "Il risultato non regge il paragone con quello ottenuto all’estero.",
+      "translation": "その結果は海外で得られたものと比較に耐えません。",
+      "session": 16
+    },
+    {
+      "id": 320,
+      "expression": "Essere ben più complesso di +",
+      "grammarNote": "名詞（～よりはるかに複雑だ）",
+      "example": "Il problema è ben più complesso di quanto sembri.",
+      "translation": "その問題は見た目よりはるかに複雑です。",
+      "session": 16
+    },
+    {
+      "id": 321,
+      "expression": "Non essere paragonabile a +",
+      "grammarNote": "名詞（～とは比べられない）",
+      "example": "Questa situazione non è paragonabile a quella precedente.",
+      "translation": "この状況は以前のものとは比べられません。",
+      "session": 17
+    },
+    {
+      "id": 322,
+      "expression": "Far risaltare +",
+      "grammarNote": "名詞（～を際立たせる）",
+      "example": "Il confronto fa risaltare i punti di forza del progetto.",
+      "translation": "比較によって、そのプロジェクトの強みが際立ちます。",
+      "session": 17
+    },
+    {
+      "id": 323,
+      "expression": "Essere indicativo più di ogni altra cosa （何よりも雄弁である）",
+      "grammarNote": "何よりも雄弁である",
+      "example": "Il silenzio è indicativo più di ogni altra cosa.",
+      "translation": "沈黙は何よりも雄弁です。",
+      "session": 17
+    },
+    {
+      "id": 324,
+      "expression": "Non essere all’altezza di +",
+      "grammarNote": "名詞（～に見合っていない）",
+      "example": "La risposta non è stata all’altezza della situazione.",
+      "translation": "その対応は状況に見合っていませんでした。",
+      "session": 17
+    },
+    {
+      "id": 325,
+      "expression": "Fare da contrappeso a +",
+      "grammarNote": "名詞（～への対抗となる）",
+      "example": "La cooperazione fa da contrappeso alla competizione.",
+      "translation": "協力は競争への対抗となります。",
+      "session": 17
+    },
+    {
+      "id": 326,
+      "expression": "A differenza di（～とは違って）",
+      "grammarNote": "～とは違って",
+      "example": "A differenza del passato, oggi le risorse sono limitate.",
+      "translation": "過去とは違って、現在は資源が限られています。",
+      "session": 17
+    },
+    {
+      "id": 327,
+      "expression": "Per contro （それに対して）",
+      "grammarNote": "それに対して",
+      "example": "I benefici sono evidenti; per contro, i costi restano elevati.",
+      "translation": "利益は明らかです。それに対してコストは依然高いです。",
+      "session": 17
+    },
+    {
+      "id": 328,
+      "expression": "In misura nettamente superiore（明らかに大きい程度で）",
+      "grammarNote": "明らかに大きい程度で",
+      "example": "Il fenomeno colpisce in misura nettamente superiore le aree urbane.",
+      "translation": "その現象は都市部を明らかに強く直撃しています。",
+      "session": 17
+    },
+    {
+      "id": 329,
+      "expression": "Di gran lunga（はるかに）",
+      "grammarNote": "はるかに",
+      "example": "Questo è di gran lunga il problema principale.",
+      "translation": "これははるかに最大の問題です。",
+      "session": 17
+    },
+    {
+      "id": 330,
+      "expression": "Senza paragoni（比べものにならないほど）",
+      "grammarNote": "比べものにならないほど",
+      "example": "La reazione è stata, senza paragoni, la più dura.",
+      "translation": "その反応は、比べものにならないほど厳しいものでした。",
+      "session": 17
+    },
+    {
+      "id": 331,
+      "expression": "In netto contrasto （明確に対立して）",
+      "grammarNote": "明確に対立して",
+      "example": "Le due strategie sono in netto contrasto.",
+      "translation": "その 2 つの戦略は明確に対立しています。",
+      "session": 17
+    },
+    {
+      "id": 332,
+      "expression": "Per certi versi（ある意味では）",
+      "grammarNote": "ある意味では",
+      "example": "Per certi versi, la situazione è migliorata.",
+      "translation": "ある意味では、状況は改善しています。",
+      "session": 17
+    },
+    {
+      "id": 333,
+      "expression": "In maniera diametralmente opposta （正反対の形で）",
+      "grammarNote": "正反対の形で",
+      "example": "I due gruppi hanno reagito in maniera diametralmente opposta.",
+      "translation": "2 つのグループは正反対の反応を示しました。",
+      "session": 17
+    },
+    {
+      "id": 334,
+      "expression": "Più che mai（これまで以上に）",
+      "grammarNote": "これまで以上に",
+      "example": "Ora è più che mai necessario agire.",
+      "translation": "今こそ、これまで以上に行動が必要です。",
+      "session": 17
+    },
+    {
+      "id": 335,
+      "expression": "In modo marcato（顕著に）",
+      "grammarNote": "顕著に",
+      "example": "La tendenza si manifesta in modo marcato tra i giovani.",
+      "translation": "その傾向は若者の間で顕著に現れています。",
+      "session": 17
+    },
+    {
+      "id": 336,
+      "expression": "Alcontrario （逆に）",
+      "grammarNote": "逆に",
+      "example": "Al contrario, la situazione è peggiorata.",
+      "translation": "逆に、状況は悪化しました。",
+      "session": 17
+    },
+    {
+      "id": 337,
+      "expression": "Sotto molti aspetti（多くの点で）",
+      "grammarNote": "多くの点で",
+      "example": "Sotto molti aspetti, il nuovo sistema è preferibile.",
+      "translation": "多くの点で、新しい制度のほうが望ましいです。",
+      "session": 17
+    },
+    {
+      "id": 338,
+      "expression": "In termini incomparabili （比較不能なほど）",
+      "grammarNote": "比較不能なほど",
+      "example": "Le perdite sono state in termini incomparabili.",
+      "translation": "損失は比較不能なほどでした。",
+      "session": 17
+    },
+    {
+      "id": 339,
+      "expression": "In maniera inequivocabile（疑いようもなく）",
+      "grammarNote": "疑いようもなく",
+      "example": "I dati mostrano in maniera inequivocabile un calo.",
+      "translation": "データは疑いようもなく減少を示しています。",
+      "session": 17
+    },
+    {
+      "id": 340,
+      "expression": "Disegno opposto （正反対の）",
+      "grammarNote": "正反対の",
+      "example": "Si sono registrati effetti di segno opposto.",
+      "translation": "正反対の影響が確認されました。",
+      "session": 17
+    },
+    {
+      "id": 341,
+      "expression": "Per certi aspetti chiave （いくつかの重要な点で）",
+      "grammarNote": "いくつかの重要な点で",
+      "example": "Per certi aspetti chiave, il modello va rivisto.",
+      "translation": "いくつかの重要な点で、そのモデルは見直す必要があります。",
+      "session": 18
+    },
+    {
+      "id": 342,
+      "expression": "In modo evidente （明らかに）",
+      "grammarNote": "明らかに",
+      "example": "Il divario è aumentato in modo evidente.",
+      "translation": "格差は明らかに拡大しました。",
+      "session": 18
+    },
+    {
+      "id": 343,
+      "expression": "In maniera sproporzionata （不釣り合いなほど）",
+      "grammarNote": "不釣り合いなほど",
+      "example": "Il costo è aumentato in maniera sproporzionata.",
+      "translation": "コストは不釣り合いなほど増加しました。",
+      "session": 18
+    },
+    {
+      "id": 344,
+      "expression": "Senza precedenti（前例のない）",
+      "grammarNote": "前例のない",
+      "example": "Si tratta di una crisi senza precedenti.",
+      "translation": "それは前例のない危機です。",
+      "session": 18
+    },
+    {
+      "id": 345,
+      "expression": "In termini radicalmente diversi （根本的に異なる形で）",
+      "grammarNote": "根本的に異なる形で",
+      "example": "La questione va affrontata in termini radicalmente diversi.",
+      "translation": "その問題は根本的に異なる形で取り組む必要があります。",
+      "session": 18
+    },
+    {
+      "id": 346,
+      "expression": "In modo inequivocabile （明白に）",
+      "grammarNote": "明白に",
+      "example": "Il messaggio è stato espresso in modo inequivocabile.",
+      "translation": "そのメッセージは明白に伝えられました。",
+      "session": 18
+    },
+    {
+      "id": 347,
+      "expression": "Di tutt’altra portata（全く別次元の規模の）",
+      "grammarNote": "全く別次元の規模の",
+      "example": "L’impatto è di tutt’altra portata rispetto al passato.",
+      "translation": "その影響は過去とは全く別次元の規模です。",
+      "session": 18
+    },
+    {
+      "id": 348,
+      "expression": "Per contrasto （対比によって）",
+      "grammarNote": "対比によって",
+      "example": "Per contrasto, emergono i limiti del sistema.",
+      "translation": "対比によって、その制度の限界が浮かび上がります。",
+      "session": 18
+    },
+    {
+      "id": 349,
+      "expression": "In senso opposto （反対の意味で）",
+      "grammarNote": "反対の意味で",
+      "example": "Altri dati vanno interpretati in senso opposto.",
+      "translation": "他のデータは反対の意味で解釈されるべきです。",
+      "session": 18
+    },
+    {
+      "id": 350,
+      "expression": "In termini decisamente diversi （明らかに異なる形で）",
+      "grammarNote": "明らかに異なる形で",
+      "example": "Il problema si pone oggi in termini decisamente diversi.",
+      "translation": "その問題は今日、明らかに異なる形で提起されています。",
+      "session": 18
+    },
+    {
+      "id": 351,
+      "expression": "Essere dovuto a +",
+      "grammarNote": "名詞（～が原因である）",
+      "example": "Il ritardo è dovuto a una serie di problemi organizzativi imprevisti.",
+      "translation": "その遅れは一連の予期せぬ組織上の問題が原因です。",
+      "session": 18
+    },
+    {
+      "id": 352,
+      "expression": "Derivare da +",
+      "grammarNote": "名詞（～に由来する）",
+      "example": "La crisi deriva da una gestione poco lungimirante delle risorse.",
+      "translation": "その危機は先見性に欠けた資源管理に由来します。",
+      "session": 18
+    },
+    {
+      "id": 353,
+      "expression": "Essere la conseguenza di +",
+      "grammarNote": "名詞（～の結果である）",
+      "example": "La decisione è la conseguenza di pressioni crescenti.",
+      "translation": "その決定は高まる圧力の結果です。",
+      "session": 18
+    },
+    {
+      "id": 354,
+      "expression": "Portare inevitabilmente a +",
+      "grammarNote": "名詞（必然的に～につながる）",
+      "example": "Una simile politica porta inevitabilmente a un aumento dei costi.",
+      "translation": "そのような政策は必然的にコスト増加につながります。",
+      "session": 18
+    },
+    {
+      "id": 355,
+      "expression": "Essere all’origine di +",
+      "grammarNote": "名詞（～の発端である）",
+      "example": "L’equivoco è stato all’origine del conflitto.",
+      "translation": "その誤解が対立の発端でした。",
+      "session": 18
+    },
+    {
+      "id": 356,
+      "expression": "Essere imputabile a +",
+      "grammarNote": "名詞（～の責任である）",
+      "example": "L’errore è imputabile a una comunicazione inefficace.",
+      "translation": "その誤りは非効率なコミュニケーションに起因します。",
+      "session": 18
+    },
+    {
+      "id": 357,
+      "expression": "Scaturire da +",
+      "grammarNote": "名詞（～から生じる）",
+      "example": "Il problema scaturisce da una mancanza di coordinamento.",
+      "translation": "その問題は調整不足から生じています。",
+      "session": 18
+    },
+    {
+      "id": 358,
+      "expression": "Essere il riflesso di +",
+      "grammarNote": "名詞（～の反映である）",
+      "example": "Il risultato è il riflesso di una strategia incoerente.",
+      "translation": "その結果は一貫性を欠く戦略の反映です。",
+      "session": 18
+    },
+    {
+      "id": 359,
+      "expression": "Innescare +",
+      "grammarNote": "名詞（～を引き起こす）",
+      "example": "La decisione ha innescato una serie di reazioni a catena.",
+      "translation": "その決定は一連の連鎖反応を引き起こしました。",
+      "session": 18
+    },
+    {
+      "id": 360,
+      "expression": "Essere favorito da +",
+      "grammarNote": "名詞（～によって促進される）",
+      "example": "Il cambiamento è favorito da un contesto normativo più flessibile.",
+      "translation": "その変化は、より柔軟な法的環境によって促進されています。",
+      "session": 18
+    },
+    {
+      "id": 361,
+      "expression": "Aver luogo a causa di +",
+      "grammarNote": "名詞（～が原因で起こる）",
+      "example": "La protesta ha avuto luogo a causa di tagli improvvisi al bilancio.",
+      "translation": "その抗議は突然の予算削減が原因で起こりました。",
+      "session": 19
+    },
+    {
+      "id": 362,
+      "expression": "Essere determinato da +",
+      "grammarNote": "名詞（～によって決定される）",
+      "example": "Il risultato finale è determinato da molteplici fattori.",
+      "translation": "最終結果は複数の要因によって決定されます。",
+      "session": 19
+    },
+    {
+      "id": 363,
+      "expression": "Dipendere in larga misura da +",
+      "grammarNote": "名詞（主に～に依存する）",
+      "example": "Il successo dipende in larga misura dalla collaborazione interna.",
+      "translation": "成功は主に内部協力に依存しています。",
+      "session": 19
+    },
+    {
+      "id": 364,
+      "expression": "Portare come conseguenza +",
+      "grammarNote": "名詞（結果として～をもたらす）",
+      "example": "La scelta ha portato come conseguenza un rallentamento generale.",
+      "translation": "その選択は結果として全体的な停滞をもたらしました。",
+      "session": 19
+    },
+    {
+      "id": 365,
+      "expression": "Essere accentuato da +",
+      "grammarNote": "名詞（～によって悪化する）",
+      "example": "Il divario è stato accentuato dalla crisi economica.",
+      "translation": "その格差は経済危機によって拡大しました。",
+      "session": 19
+    },
+    {
+      "id": 366,
+      "expression": "Essere riconducibile a una combinazione di +",
+      "grammarNote": "名詞（～の組み合わせに起因する）",
+      "example": "Il fenomeno è riconducibile a una combinazione di fattori sociali ed economici.",
+      "translation": "その現象は社会的・経済的要因の組み合わせに起因します。",
+      "session": 19
+    },
+    {
+      "id": 367,
+      "expression": "Avere effetto +",
+      "grammarNote": "名詞（結果として～をもたらす）",
+      "example": "La riforma ha come effetto una maggiore semplificazione.",
+      "translation": "その改革は結果としてより大きな簡素化をもたらします。",
+      "session": 19
+    },
+    {
+      "id": 368,
+      "expression": "Essere alimentato da +",
+      "grammarNote": "名詞（～によって助長される）",
+      "example": "Il dibattito è alimentato da informazioni contrastanti.",
+      "translation": "その議論は相反する情報によって助長されています。",
+      "session": 19
+    },
+    {
+      "id": 369,
+      "expression": "Essere in parte spiegato da +",
+      "grammarNote": "名詞（一部は～で説明できる）",
+      "example": "Il calo può essere in parte spiegato da fattori stagionali.",
+      "translation": "その減少は季節要因によって一部説明できます。",
+      "session": 19
+    },
+    {
+      "id": 370,
+      "expression": "Portare conseguenza +",
+      "grammarNote": "名詞（～を伴う）",
+      "example": "Ogni cambiamento porta con sé rischi e opportunità.",
+      "translation": "あらゆる変化はリスクと機会を伴います。",
+      "session": 19
+    },
+    {
+      "id": 371,
+      "expression": "Essere alla base di +",
+      "grammarNote": "名詞（～の根底にある）",
+      "example": "La fiducia è alla base di ogni relazione duratura.",
+      "translation": "信頼はあらゆる長続きする関係の基盤です。",
+      "session": 19
+    },
+    {
+      "id": 372,
+      "expression": "Essere il motore di +",
+      "grammarNote": "名詞（～の原動力である）",
+      "example": "L’innovazione è il motore della crescita economica.",
+      "translation": "イノベーションは経済成長の原動力です。",
+      "session": 19
+    },
+    {
+      "id": 373,
+      "expression": "Essere amplificato da +",
+      "grammarNote": "名詞（～によって拡大される）",
+      "example": "Il fenomeno è stato amplificato dai media.",
+      "translation": "その現象はメディアによって拡大されました。",
+      "session": 19
+    },
+    {
+      "id": 374,
+      "expression": "Avere origine in +",
+      "grammarNote": "名詞（～に起源をもつ）",
+      "example": "La tradizione ha origine in pratiche antiche.",
+      "translation": "その伝統は古い慣習に起源をもっています。",
+      "session": 19
+    },
+    {
+      "id": 375,
+      "expression": "Essere il risultato diretto di +",
+      "grammarNote": "名詞（～の直接的な結果である）",
+      "example": "Il cambiamento è il risultato diretto delle nuove politiche.",
+      "translation": "その変化は新しい政策の直接的な結果です。",
+      "session": 19
+    },
+    {
+      "id": 376,
+      "expression": "Per effetto di（～の影響で）",
+      "grammarNote": "～の影響で",
+      "example": "Per effetto della crisi, molte imprese hanno chiuso.",
+      "translation": "危機の影響で、多くの企業が倒産しました。",
+      "session": 19
+    },
+    {
+      "id": 377,
+      "expression": "Di conseguenza （その結果）",
+      "grammarNote": "その結果",
+      "example": "I costi sono aumentati e, di conseguenza, i prezzi sono saliti.",
+      "translation": "コストが上がり、その結果価格も上昇しました。",
+      "session": 19
+    },
+    {
+      "id": 378,
+      "expression": "In ragione di（～を理由に）",
+      "grammarNote": "～を理由に",
+      "example": "La decisione è stata presa in ragione delle nuove esigenze.",
+      "translation": "その決定は新たな要請を理由に下されました。",
+      "session": 19
+    },
+    {
+      "id": 379,
+      "expression": "In virtù di ciò （それによって）",
+      "grammarNote": "それによって",
+      "example": "In virtù di ciò, il piano è stato modificato.",
+      "translation": "それによって、計画は修正されました。",
+      "session": 19
+    },
+    {
+      "id": 380,
+      "expression": "Alla base di tutto（すべての根底には）",
+      "grammarNote": "すべての根底には",
+      "example": "Alla base di tutto vi è una questione di fiducia.",
+      "translation": "すべての根底には信頼の問題があります。",
+      "session": 19
+    },
+    {
+      "id": 381,
+      "expression": "Come conseguenza diretta （直接の結果として）",
+      "grammarNote": "直接の結果として",
+      "example": "Come conseguenza diretta, il progetto è stato sospeso.",
+      "translation": "直接の結果として、そのプロジェクトは中断されました。",
+      "session": 20
+    },
+    {
+      "id": 382,
+      "expression": "In risposta a （～への対応として）",
+      "grammarNote": "～への対応として",
+      "example": "La misura è stata adottata in risposta alle critiche.",
+      "translation": "その措置は批判への対応として採用されました。",
+      "session": 20
+    },
+    {
+      "id": 383,
+      "expression": "In funzione di +",
+      "grammarNote": "名詞（～に応じて）",
+      "example": "Le risorse saranno distribuite in funzione delle priorità.",
+      "translation": "資源は優先事項に応じて配分されます。",
+      "session": 20
+    },
+    {
+      "id": 384,
+      "expression": "In seguito a （～の後で／～を受けて）",
+      "grammarNote": "～の後で／～を受けて",
+      "example": "In seguito all’annuncio, i mercati hanno reagito negativamente.",
+      "translation": "発表を受けて、市場は否定的に反応しました。",
+      "session": 20
+    },
+    {
+      "id": 385,
+      "expression": "In relazione a （～に関連して）",
+      "grammarNote": "～に関連して",
+      "example": "Sono emersi dubbi in relazione alla procedura adottata.",
+      "translation": "採用された手続きに関連して疑問が浮上しました。",
+      "session": 20
+    },
+    {
+      "id": 386,
+      "expression": "In conseguenza di（～の結果として）",
+      "grammarNote": "～の結果として",
+      "example": "In conseguenza dei ritardi, il calendario è stato rivisto.",
+      "translation": "遅延の結果、スケジュールは見直されました。",
+      "session": 20
+    },
+    {
+      "id": 387,
+      "expression": "In quanto tale （その性質上）",
+      "grammarNote": "その性質上",
+      "example": "Il progetto, in quanto tale, comporta dei rischi.",
+      "translation": "そのプロジェクトは、その性質上いくつかのリスクを伴います。",
+      "session": 20
+    },
+    {
+      "id": 388,
+      "expression": "Per questo motivo （この理由で）",
+      "grammarNote": "この理由で",
+      "example": "Per questo motivo, è stata avviata un’indagine interna.",
+      "translation": "この理由で、内部調査が開始されました。",
+      "session": 20
+    },
+    {
+      "id": 389,
+      "expression": "Da ciò deriva che（そこから～ということになる）",
+      "grammarNote": "そこから～ということになる",
+      "example": "Da ciò deriva che la strategia va ripensata.",
+      "translation": "そこから、その戦略を再考すべきだということになります。",
+      "session": 20
+    },
+    {
+      "id": 390,
+      "expression": "Come risultato （結果として）",
+      "grammarNote": "結果として",
+      "example": "Come risultato, la qualità complessiva è migliorata.",
+      "translation": "結果として、全体の質は向上しました。",
+      "session": 20
+    },
+    {
+      "id": 391,
+      "expression": "Alla radice（根本には）",
+      "grammarNote": "根本には",
+      "example": "Alla radice del problema vi è una cattiva comunicazione.",
+      "translation": "問題の根本には不十分なコミュニケーションがあります。",
+      "session": 20
+    },
+    {
+      "id": 392,
+      "expression": "A seguito di（～を受けて）",
+      "grammarNote": "～を受けて",
+      "example": "A seguito delle proteste, la legge è stata modificata.",
+      "translation": "抗議を受けて、その法律は改正されました。",
+      "session": 20
+    },
+    {
+      "id": 393,
+      "expression": "In ultima analisi（突き詰めれば）",
+      "grammarNote": "突き詰めれば",
+      "example": "In ultima analisi, tutto dipende dalla volontà politica.",
+      "translation": "突き詰めれば、すべては政治的意思にかかっています。",
+      "session": 20
+    },
+    {
+      "id": 394,
+      "expression": "Per effetto combinato di（～の複合的影響で）",
+      "grammarNote": "～の複合的影響で",
+      "example": "Per effetto combinato di vari fattori, la situazione è peggiorata.",
+      "translation": "複数要因の複合的影響で、状況は悪化しました。",
+      "session": 20
+    },
+    {
+      "id": 395,
+      "expression": "In base a ciò （それに基づいて）",
+      "grammarNote": "それに基づいて",
+      "example": "In base a ciò, verranno adottate nuove misure.",
+      "translation": "それに基づいて、新たな措置が採られます。",
+      "session": 20
+    },
+    {
+      "id": 396,
+      "expression": "In modo conseguente （論理的に一貫して）",
+      "grammarNote": "論理的に一貫して",
+      "example": "Il piano è stato sviluppato in modo conseguente.",
+      "translation": "その計画は論理的に一貫して策定されました。",
+      "session": 20
+    },
+    {
+      "id": 397,
+      "expression": "Alla luce di questo （これを踏まえて）",
+      "grammarNote": "これを踏まえて",
+      "example": "Alla luce di questo, occorre rivedere le priorità.",
+      "translation": "これを踏まえて、優先事項を見直す必要があります。",
+      "session": 20
+    },
+    {
+      "id": 398,
+      "expression": "Come effetto collaterale （副次的影響として）",
+      "grammarNote": "副次的影響として",
+      "example": "Come effetto collaterale, si è verificato un rallentamento.",
+      "translation": "副次的影響として、停滞が生じました。",
+      "session": 20
+    },
+    {
+      "id": 399,
+      "expression": "In ultima conseguenza （最終的な帰結として）",
+      "grammarNote": "最終的な帰結として",
+      "example": "In ultima conseguenza, il sistema non ha retto.",
+      "translation": "最終的な帰結として、その制度は持ちこたえられませんでした。",
+      "session": 20
+    },
+    {
+      "id": 400,
+      "expression": "In sintesi causale （因果関係をまとめると）",
+      "grammarNote": "因果関係をまとめると",
+      "example": "In sintesi causale, la crisi nasce da scelte sbagliate.",
+      "translation": "因果関係をまとめると、その危機は誤った選択から生じています。",
+      "session": 20
+    },
+    {
+      "id": 401,
+      "expression": "Ai sensi di +",
+      "grammarNote": "名詞（～に基づいて〈法律用語〉）",
+      "example": "Ai sensi della normativa vigente, la richiesta deve essere respinta.",
+      "translation": "現行法規に基づき、その申請は却下されなければなりません。",
+      "session": 21
+    },
+    {
+      "id": 402,
+      "expression": "In ottemperanza a +",
+      "grammarNote": "名詞（～を順守して）",
+      "example": "In ottemperanza alle direttive ministeriali, il regolamento è stato aggiornato.",
+      "translation": "省令を順守して、その規則は改定されました。",
+      "session": 21
+    },
+    {
+      "id": 403,
+      "expression": "Essere fatto salvo +",
+      "grammarNote": "名詞（～を留保する）",
+      "example": "È fatto salvo il diritto di presentare ricorso.",
+      "translation": "不服申立ての権利は留保されます。",
+      "session": 21
+    },
+    {
+      "id": 404,
+      "expression": "Ferma restando +",
+      "grammarNote": "名詞（～を前提として）",
+      "example": "Ferma restando la validità del contratto, alcune clausole verranno modificate.",
+      "translation": "契約の有効性を前提として、いくつかの条項が修正されます。",
+      "session": 21
+    },
+    {
+      "id": 405,
+      "expression": "Essere tenuto a ottemperare a +",
+      "grammarNote": "名詞（～を順守する義務がある）",
+      "example": "Il concessionario è tenuto a ottemperare alle disposizioni previste.",
+      "translation": "受託者は定められた規定を順守する義務があります。",
+      "session": 21
+    },
+    {
+      "id": 406,
+      "expression": "Dare attuazione a +",
+      "grammarNote": "名詞（～を実施する〈公式〉）",
+      "example": "Il decreto dà attuazione alla riforma approvata dal parlamento.",
+      "translation": "その政令は議会で承認された改革を実施するものです。",
+      "session": 21
+    },
+    {
+      "id": 407,
+      "expression": "Essere soggetto alle disposizioni di +",
+      "grammarNote": "名詞（～の規定に従う）",
+      "example": "Il procedimento è soggetto alle disposizioni di legge.",
+      "translation": "その手続きは法の規定に従います。",
+      "session": 21
+    },
+    {
+      "id": 408,
+      "expression": "Fatto salvo quanto previsto da +",
+      "grammarNote": "名詞（～に定める内容を除き）",
+      "example": "Fatto salvo quanto previsto dal contratto, si applicano le norme generali.",
+      "translation": "契約に定める内容を除き、一般規定が適用されます。",
+      "session": 21
+    },
+    {
+      "id": 409,
+      "expression": "Essere suscettibile di impugnazione （不服申立ての対象となる）",
+      "grammarNote": "不服申立ての対象となる",
+      "example": "Il provvedimento è suscettibile di impugnazione.",
+      "translation": "その措置は不服申立ての対象となります。",
+      "session": 21
+    },
+    {
+      "id": 410,
+      "expression": "Entrare in vigore （施行される）",
+      "grammarNote": "施行される",
+      "example": "La legge entrerà in vigore a partire dal prossimo mese.",
+      "translation": "その法律は来月から施行されます。",
+      "session": 21
+    },
+    {
+      "id": 411,
+      "expression": "Essere vincolante per +",
+      "grammarNote": "名詞（～を拘束する）",
+      "example": "La decisione è vincolante per tutte le parti coinvolte.",
+      "translation": "その決定は関係するすべての当事者を拘束します。",
+      "session": 21
+    },
+    {
+      "id": 412,
+      "expression": "Essere adottato con decreto （政令によって採択される）",
+      "grammarNote": "政令によって採択される",
+      "example": "Il provvedimento è stato adottato con decreto ministeriale.",
+      "translation": "その措置は省令によって採択されました。",
+      "session": 21
+    },
+    {
+      "id": 413,
+      "expression": "Essere revocato（撤回される）",
+      "grammarNote": "撤回される",
+      "example": "Il permesso può essere revocato in caso di violazioni.",
+      "translation": "違反があった場合、その許可は撤回されることがあります。",
+      "session": 21
+    },
+    {
+      "id": 414,
+      "expression": "Prevedere espressamente che +",
+      "grammarNote": "接続法（明示的に～と定める）",
+      "example": "La legge prevede espressamente che vengano rispettati tali requisiti.",
+      "translation": "その法律は、これらの要件が守られることを明示的に定めています。",
+      "session": 21
+    },
+    {
+      "id": 415,
+      "expression": "Essere passibile di sanzioni （制裁の対象となる）",
+      "grammarNote": "制裁の対象となる",
+      "example": "Il mancato rispetto delle norme è passibile di sanzioni.",
+      "translation": "規則違反は制裁の対象となります。",
+      "session": 21
+    },
+    {
+      "id": 416,
+      "expression": "Essere disciplinato da +",
+      "grammarNote": "名詞（～によって規定される）",
+      "example": "Il rapporto è disciplinato da specifiche disposizioni contrattuali.",
+      "translation": "その関係は特定の契約条項によって規定されています。",
+      "session": 21
+    },
+    {
+      "id": 417,
+      "expression": "Aifinidi +",
+      "grammarNote": "名詞（～の目的で〈公式〉）",
+      "example": "Ai fini della valutazione, saranno presi in considerazione diversi criteri.",
+      "translation": "評価の目的で、複数の基準が考慮されます。",
+      "session": 21
+    },
+    {
+      "id": 418,
+      "expression": "Essere fatto obbligo di +",
+      "grammarNote": "不定詞（～する義務を課す）",
+      "example": "È fatto obbligo di presentare la documentazione richiesta.",
+      "translation": "求められた書類を提出する義務があります。",
+      "session": 21
+    },
+    {
+      "id": 419,
+      "expression": "Inderogaa +",
+      "grammarNote": "名詞（～の例外として）",
+      "example": "In deroga alla normativa generale, è concessa una proroga.",
+      "translation": "一般規則の例外として、延長が認められます。",
+      "session": 21
+    },
+    {
+      "id": 420,
+      "expression": "Essere sottoposto a +",
+      "grammarNote": "名詞（～に付される）",
+      "example": "Il progetto sarà sottoposto a valutazione tecnica.",
+      "translation": "その計画は技術的評価に付されます。",
+      "session": 21
+    },
+    {
+      "id": 421,
+      "expression": "A decorrere da +",
+      "grammarNote": "日付／時点（～から起算して）",
+      "example": "La disposizione si applica a decorrere dal primo gennaio.",
+      "translation": "その規定は 1 月 1 日から適用されます。",
+      "session": 22
+    },
+    {
+      "id": 422,
+      "expression": "Fatto divieto di +",
+      "grammarNote": "不定詞（～を禁止する）",
+      "example": "È fatto divieto di utilizzare i dati per fini commerciali.",
+      "translation": "データを商業目的で使用することは禁止されています。",
+      "session": 22
+    },
+    {
+      "id": 423,
+      "expression": "Essere oggetto di deroga（例外扱いとなる）",
+      "grammarNote": "例外扱いとなる",
+      "example": "La norma può essere oggetto di deroga in casi specifici.",
+      "translation": "その規則は特定の場合に例外扱いとなることがあります。",
+      "session": 22
+    },
+    {
+      "id": 424,
+      "expression": "Esseredemandatoa +",
+      "grammarNote": "名詞（～に委ねられる）",
+      "example": "La decisione è demandata all’autorità competente.",
+      "translation": "その決定は所轄当局に委ねられます。",
+      "session": 22
+    },
+    {
+      "id": 425,
+      "expression": "Salvo diversa disposizione （別段の定めがない限り）",
+      "grammarNote": "別段の定めがない限り",
+      "example": "Salvo diversa disposizione, si applicano le norme ordinarie.",
+      "translation": "別段の定めがない限り、通常規定が適用されます。",
+      "session": 22
+    },
+    {
+      "id": 426,
+      "expression": "Ai sensi di legge （法に基づき）",
+      "grammarNote": "法に基づき",
+      "example": "Ai sensi di legge, il termine non è prorogabile.",
+      "translation": "法に基づき、その期限は延長できません。",
+      "session": 22
+    },
+    {
+      "id": 427,
+      "expression": "In conformità alle disposizioni（規定に従って）",
+      "grammarNote": "規定に従って",
+      "example": "Il procedimento è stato avviato in conformità alle disposizioni vigenti.",
+      "translation": "その手続きは現行規定に従って開始されました。",
+      "session": 22
+    },
+    {
+      "id": 428,
+      "expression": "A tutti gli effetti di legge （法的に完全に）",
+      "grammarNote": "法的に完全に",
+      "example": "Il documento è valido a tutti gli effetti di legge.",
+      "translation": "その書類は法的に完全に有効です。",
+      "session": 22
+    },
+    {
+      "id": 429,
+      "expression": "Per quanto previsto da （～に定められている限り）",
+      "grammarNote": "～に定められている限り",
+      "example": "Per quanto previsto dal regolamento, la domanda è irricevibile.",
+      "translation": "規則に定められている限り、その申請は受理できません。",
+      "session": 22
+    },
+    {
+      "id": 430,
+      "expression": "In via transitoria （暫定的に）",
+      "grammarNote": "暫定的に",
+      "example": "In via transitoria, si applicano le disposizioni precedenti.",
+      "translation": "暫定的に、従来の規定が適用されます。",
+      "session": 22
+    },
+    {
+      "id": 431,
+      "expression": "In mancanza di（～がない場合）",
+      "grammarNote": "～がない場合",
+      "example": "In mancanza di accordo, si procederà d’ufficio.",
+      "translation": "合意がない場合、職権で手続きが進められます。",
+      "session": 22
+    },
+    {
+      "id": 432,
+      "expression": "Fatto salvo（～を除いて）",
+      "grammarNote": "～を除いて",
+      "example": "Fatto salvo quanto già stabilito, il termine resta invariato.",
+      "translation": "すでに定められている内容を除き、期限は変わりません。",
+      "session": 22
+    },
+    {
+      "id": 433,
+      "expression": "In applicazione di（～の適用として）",
+      "grammarNote": "～の適用として",
+      "example": "In applicazione della norma, il contributo è stato revocato.",
+      "translation": "規定の適用として、その補助金は取り消されました。",
+      "session": 22
+    },
+    {
+      "id": 434,
+      "expression": "Ai fini dell’applicazione （適用上）",
+      "grammarNote": "適用上",
+      "example": "Ai fini dell’applicazione, rileva la data di presentazione.",
+      "translation": "適用上、提出日が重要となります。",
+      "session": 22
+    },
+    {
+      "id": 435,
+      "expression": "In osservanza di（～を順守して）",
+      "grammarNote": "～を順守して",
+      "example": "In osservanza delle disposizioni, l’attività è stata sospesa.",
+      "translation": "規定を順守して、その活動は停止されました。",
+      "session": 22
+    },
+    {
+      "id": 436,
+      "expression": "In via eccezionale （例外的に）",
+      "grammarNote": "例外的に",
+      "example": "In via eccezionale, è consentita una deroga temporanea.",
+      "translation": "例外的に、一時的な特例が認められます。",
+      "session": 22
+    },
+    {
+      "id": 437,
+      "expression": "In assenza di diversa indicazione （別の指示がない限り）",
+      "grammarNote": "別の指示がない限り",
+      "example": "In assenza di diversa indicazione, valgono le regole generali.",
+      "translation": "別の指示がない限り、一般規則が適用されます。",
+      "session": 22
+    },
+    {
+      "id": 438,
+      "expression": "Ai fini amministrativi（行政上）",
+      "grammarNote": "行政上",
+      "example": "Ai fini amministrativi, il documento è sufficiente.",
+      "translation": "行政上、その書類で十分です。",
+      "session": 22
+    },
+    {
+      "id": 439,
+      "expression": " norma di legge （法の定めにより）",
+      "grammarNote": "法の定めにより",
+      "example": "A norma di legge, il contratto deve essere registrato.",
+      "translation": "法の定めにより、その契約は登録されなければなりません。",
+      "session": 22
+    },
+    {
+      "id": 440,
+      "expression": "In via definitiva （最終的に）",
+      "grammarNote": "最終的に",
+      "example": "La graduatoria è stata approvata in via definitiva.",
+      "translation": "順位表は最終的に承認されました。",
+      "session": 22
+    },
+    {
+      "id": 441,
+      "expression": "Per disposizione espressa （明文規定により）",
+      "grammarNote": "明文規定により",
+      "example": "Per disposizione espressa, il termine è perentorio.",
+      "translation": "明文規定により、その期限は厳格です。",
+      "session": 23
+    },
+    {
+      "id": 442,
+      "expression": "In base alla normativa vigente （現行法規に基づいて）",
+      "grammarNote": "現行法規に基づいて",
+      "example": "In base alla normativa vigente, la richiesta non è accoglibile.",
+      "translation": "現行法規に基づき、その申請は認められません。",
+      "session": 23
+    },
+    {
+      "id": 443,
+      "expression": "In pendenza di（～の係争中に）",
+      "grammarNote": "～の係争中に",
+      "example": "In pendenza del giudizio, l’efficacia è sospesa.",
+      "translation": "裁判係属中、その効力は停止されます。",
+      "session": 23
+    },
+    {
+      "id": 444,
+      "expression": "A pena di nullità （無効を条件として）",
+      "grammarNote": "無効を条件として",
+      "example": "Il contratto deve essere firmato, a pena di nullità.",
+      "translation": "その契約は、無効を条件として署名されなければなりません。",
+      "session": 23
+    },
+    {
+      "id": 445,
+      "expression": "Ai fini della validità （有効性のために）",
+      "grammarNote": "有効性のために",
+      "example": "Ai fini della validità, è richiesta la forma scritta.",
+      "translation": "有効性のために、書面形式が求められます。",
+      "session": 23
+    },
+    {
+      "id": 446,
+      "expression": "In sede di +",
+      "grammarNote": "名詞（～の場で）",
+      "example": "La questione verrà affrontata in sede giudiziaria.",
+      "translation": "その問題は司法の場で扱われます。",
+      "session": 23
+    },
+    {
+      "id": 447,
+      "expression": "In via subordinata （副次的に）",
+      "grammarNote": "副次的に",
+      "example": "In via subordinata, si richiede un riesame.",
+      "translation": "副次的に、再審査が求められています。",
+      "session": 23
+    },
+    {
+      "id": 448,
+      "expression": "Per quanto di competenza （所管の範囲で）",
+      "grammarNote": "所管の範囲で",
+      "example": "Per quanto di competenza, l’ufficio ha provveduto.",
+      "translation": "所管の範囲で、その部署は対応しました。",
+      "session": 23
+    },
+    {
+      "id": 449,
+      "expression": "In via cautelare （予防的に）",
+      "grammarNote": "予防的に",
+      "example": "In via cautelare, l’attività è stata sospesa.",
+      "translation": "予防的に、その活動は停止されました。",
+      "session": 23
+    },
+    {
+      "id": 450,
+      "expression": "Salvo quanto disposto （定められている内容を除き）",
+      "grammarNote": "定められている内容を除き",
+      "example": "Salvo quanto disposto, la procedura resta invariata.",
+      "translation": "定められている内容を除き、手続きは変更されません。",
+      "session": 23
+    },
+    {
+      "id": 451,
+      "expression": "Lasciare intendere +",
+      "grammarNote": "名詞／c he 節（～をほのめかす）",
+      "example": "Le sue parole lasciano intendere una possibile revisione della strategia.",
+      "translation": "彼の発言は、戦略見直しの可能性をほのめかしています。",
+      "session": 23
+    },
+    {
+      "id": 452,
+      "expression": "Non è escluso che +",
+      "grammarNote": "接続法（～も排除できない）",
+      "example": "Non è escluso che si giunga a una soluzione di compromesso.",
+      "translation": "妥協的な解決に至る可能性も排除できません。",
+      "session": 23
+    },
+    {
+      "id": 453,
+      "expression": "Prestarsia +",
+      "grammarNote": "名詞（～に適している／～を招きやすい）",
+      "example": "La formulazione si presta a interpretazioni ambigue.",
+      "translation": "その表現は曖昧な解釈を招きやすいです。",
+      "session": 23
+    },
+    {
+      "id": 454,
+      "expression": "Non essere immune da +",
+      "grammarNote": "名詞（～を免れていない）",
+      "example": "Il progetto non è immune da rischi.",
+      "translation": "その計画にはリスクがないわけではありません。",
+      "session": 23
+    },
+    {
+      "id": 455,
+      "expression": "Configurarsi come +",
+      "grammarNote": "名詞（～として位置づけられる）",
+      "example": "La misura si configura come un primo passo verso la riforma.",
+      "translation": "その措置は改革への第一歩として位置づけられます。",
+      "session": 23
+    },
+    {
+      "id": 456,
+      "expression": "Essere suscettibile di letture diverse（多様な解釈が可能である）",
+      "grammarNote": "多様な解釈が可能である",
+      "example": "Il fenomeno è suscettibile di letture diverse a seconda del contesto.",
+      "translation": "その現象は文脈次第で多様な解釈が可能です。",
+      "session": 23
+    },
+    {
+      "id": 457,
+      "expression": "Non è un caso che +",
+      "grammarNote": "接続法（～は偶然ではない）",
+      "example": "Non è un caso che il tema ricorra frequentemente nel dibattito pubblico.",
+      "translation": "そのテーマが公共の議論で頻繁に現れるのは偶然ではありません。",
+      "session": 23
+    },
+    {
+      "id": 458,
+      "expression": "Porsi come +",
+      "grammarNote": "名詞（～として自らを位置づける）",
+      "example": "L’azienda si pone come punto di riferimento nel settore.",
+      "translation": "その企業は業界の基準的存在として自らを位置づけています。",
+      "session": 23
+    },
+    {
+      "id": 459,
+      "expression": "Risultare difficilmente conciliabile con +",
+      "grammarNote": "名詞（～と両立しがたい）",
+      "example": "Questa scelta risulta difficilmente conciliabile con gli obiettivi dichiarati.",
+      "translation": "この選択は、掲げられた目標と両立しがたいものです。",
+      "session": 23
+    },
+    {
+      "id": 460,
+      "expression": "Non essere privo di implicazioni （含意がないわけではない）",
+      "grammarNote": "含意がないわけではない",
+      "example": "La decisione non è priva di implicazioni politiche.",
+      "translation": "その決定には政治的含意がないわけではありません。",
+      "session": 23
+    },
+    {
+      "id": 461,
+      "expression": "Prestare il fianco a +",
+      "grammarNote": "名詞（～の批判を招く）",
+      "example": "La mancanza di chiarezza presta il fianco a critiche.",
+      "translation": "明確さの欠如は批判を招きます。",
+      "session": 24
+    },
+    {
+      "id": 462,
+      "expression": "Lasciare spazio a +",
+      "grammarNote": "名詞（～の余地を残す）",
+      "example": "L’accordo lascia spazio a futuri aggiustamenti.",
+      "translation": "その合意は将来的な調整の余地を残しています。",
+      "session": 24
+    },
+    {
+      "id": 463,
+      "expression": "Configurare +",
+      "grammarNote": "名詞（～を構成する／成立させる）",
+      "example": "Tali elementi configurano un quadro complesso.",
+      "translation": "それらの要素が複雑な構図を形成しています。",
+      "session": 24
+    },
+    {
+      "id": 464,
+      "expression": "Essere lungi dal +",
+      "grammarNote": "不定詞（～には程遠い）",
+      "example": "La soluzione è lungi dal risolvere il problema alla radice.",
+      "translation": "その解決策は問題を根本的に解決するには程遠いです。",
+      "session": 24
+    },
+    {
+      "id": 465,
+      "expression": "Porre le premesse per +",
+      "grammarNote": "名詞（～の土台を築く）",
+      "example": "La riforma pone le premesse per un cambiamento duraturo.",
+      "translation": "その改革は持続的な変化の土台を築きます。",
+      "session": 24
+    },
+    {
+      "id": 466,
+      "expression": "Essere passibile di interpretazione （解釈の余地がある）",
+      "grammarNote": "解釈の余地がある",
+      "example": "Il testo è passibile di interpretazione.",
+      "translation": "その文章には解釈の余地があります。",
+      "session": 24
+    },
+    {
+      "id": 467,
+      "expression": "Non potersi prescindere da +",
+      "grammarNote": "名詞（～を抜きにしては考えられない）",
+      "example": "Non ci si può prescindere dal contesto storico.",
+      "translation": "歴史的文脈を抜きにしては考えられません。",
+      "session": 24
+    },
+    {
+      "id": 468,
+      "expression": "Risultare evidente che +",
+      "grammarNote": "接続法（～であることが明らかになる）",
+      "example": "Risulta evidente che il problema richieda un approccio sistemico.",
+      "translation": "その問題が体系的なアプローチを要することは明らかです。",
+      "session": 24
+    },
+    {
+      "id": 469,
+      "expression": "Essere indicativo di una tendenza（傾向を示している）",
+      "grammarNote": "傾向を示している",
+      "example": "Il dato è indicativo di una tendenza in atto.",
+      "translation": "その数値は進行中の傾向を示しています。",
+      "session": 24
+    },
+    {
+      "id": 470,
+      "expression": "Lasciare aperti interrogativi su +",
+      "grammarNote": "名詞（～に疑問を残す）",
+      "example": "La riforma lascia aperti interrogativi sulla sua efficacia.",
+      "translation": "その改革は有効性について疑問を残しています。",
+      "session": 24
+    },
+    {
+      "id": 471,
+      "expression": "Non essere riconducibile a una sola causa （単一の原因に帰せない）",
+      "grammarNote": "単一の原因に帰せない",
+      "example": "Il fenomeno non è riconducibile a una sola causa.",
+      "translation": "その現象は単一の原因に帰することはできません。",
+      "session": 24
+    },
+    {
+      "id": 472,
+      "expression": "Configurarsi come un banco di prova （試金石となる）",
+      "grammarNote": "試金石となる",
+      "example": "La crisi si configura come un banco di prova per il sistema.",
+      "translation": "その危機は制度にとっての試金石となっています。",
+      "session": 24
+    },
+    {
+      "id": 473,
+      "expression": "Essere meritevole di attenzione （注目に値する）",
+      "grammarNote": "注目に値する",
+      "example": "L’iniziativa è meritevole di attenzione.",
+      "translation": "その取り組みは注目に値します。",
+      "session": 24
+    },
+    {
+      "id": 474,
+      "expression": "Non esaurirsi in +",
+      "grammarNote": "名詞（～にとどまらない）",
+      "example": "Il dibattito non si esaurisce in una contrapposizione ideologica.",
+      "translation": "その議論は思想的対立にとどまりません。",
+      "session": 24
+    },
+    {
+      "id": 475,
+      "expression": "Risultare emblematico di +",
+      "grammarNote": "名詞（～を象徴している）",
+      "example": "Il caso risulta emblematico di una crisi più ampia.",
+      "translation": "その事例は、より大きな危機を象徴しています。",
+      "session": 24
+    },
+    {
+      "id": 476,
+      "expression": "In filigrana （行間に）",
+      "grammarNote": "行間に",
+      "example": "In filigrana, emerge una forte critica al sistema attuale.",
+      "translation": "行間には、現行制度への強い批判が読み取れます。",
+      "session": 24
+    },
+    {
+      "id": 477,
+      "expression": "Per così dire （いわば）",
+      "grammarNote": "いわば",
+      "example": "È, per così dire, un punto di svolta.",
+      "translation": "いわば、それは転換点です。",
+      "session": 24
+    },
+    {
+      "id": 478,
+      "expression": "In qualche misura （ある程度）",
+      "grammarNote": "ある程度",
+      "example": "Il problema è stato risolto in qualche misura.",
+      "translation": "その問題はある程度解決されました。",
+      "session": 24
+    },
+    {
+      "id": 479,
+      "expression": "Intermini non banali（一筋縄ではいかない形で）",
+      "grammarNote": "一筋縄ではいかない形で",
+      "example": "La questione si pone in termini non banali.",
+      "translation": "その問題は単純ではない形で提起されています。",
+      "session": 24
+    },
+    {
+      "id": 480,
+      "expression": "In controluce （逆光で見ると）",
+      "grammarNote": "逆光で見ると",
+      "example": "In controluce, si colgono le contraddizioni del discorso.",
+      "translation": "逆光で見ると、その議論の矛盾が見えてきます。",
+      "session": 24
+    },
+    {
+      "id": 481,
+      "expression": "In senso problematico （問題含みで）",
+      "grammarNote": "問題含みで",
+      "example": "Il concetto va inteso in senso problematico.",
+      "translation": "その概念は問題含みで理解されるべきです。",
+      "session": 25
+    },
+    {
+      "id": 482,
+      "expression": "Per certi aspetti rilevanti （いくつかの重要な点で）",
+      "grammarNote": "いくつかの重要な点で",
+      "example": "Per certi aspetti rilevanti, la proposta è innovativa.",
+      "translation": "いくつかの重要な点で、その提案は革新的です。",
+      "session": 25
+    },
+    {
+      "id": 483,
+      "expression": " ben riflettere （よく考えてみると）",
+      "grammarNote": "よく考えてみると",
+      "example": "A ben riflettere, la soluzione non è così ovvia.",
+      "translation": "よく考えてみると、その解決策はそれほど自明ではありません。",
+      "session": 25
+    },
+    {
+      "id": 484,
+      "expression": "In via interpretativa （解釈上）",
+      "grammarNote": "解釈上",
+      "example": "In via interpretativa, il testo può essere ampliato.",
+      "translation": "解釈上、その文章は拡張して理解できます。",
+      "session": 25
+    },
+    {
+      "id": 485,
+      "expression": "In senso lato （広い意味で）",
+      "grammarNote": "広い意味で",
+      "example": "In senso lato, la questione riguarda tutti.",
+      "translation": "広い意味では、その問題は誰にでも関係します。",
+      "session": 25
+    },
+    {
+      "id": 486,
+      "expression": "Intermini sfumati（ニュアンスを伴って）",
+      "grammarNote": "ニュアンスを伴って",
+      "example": "Il concetto è espresso in termini sfumati.",
+      "translation": "その概念は微妙なニュアンスを伴って表現されています。",
+      "session": 25
+    },
+    {
+      "id": 487,
+      "expression": "A tratti（ところどころで）",
+      "grammarNote": "ところどころで",
+      "example": "A tratti, il discorso appare contraddittorio.",
+      "translation": "ところどころで、その話は矛盾しているように見えます。",
+      "session": 25
+    },
+    {
+      "id": 488,
+      "expression": "Nel sottotesto （暗黙の前提として）",
+      "grammarNote": "暗黙の前提として",
+      "example": "Nel sottotesto, si avverte una forte tensione.",
+      "translation": "暗黙の前提として、強い緊張感が感じられます。",
+      "session": 25
+    },
+    {
+      "id": 489,
+      "expression": "In maniera implicita （暗に）",
+      "grammarNote": "暗に",
+      "example": "La critica è formulata in maniera implicita.",
+      "translation": "その批判は暗に表現されています。",
+      "session": 25
+    },
+    {
+      "id": 490,
+      "expression": "In un certo qual senso （ある意味では）",
+      "grammarNote": "ある意味では",
+      "example": "In un certo qual senso, la crisi ha rafforzato il sistema.",
+      "translation": "ある意味では、その危機は制度を強化しました。",
+      "session": 25
+    },
+    {
+      "id": 491,
+      "expression": "Per moltiversi（多くの点で）",
+      "grammarNote": "多くの点で",
+      "example": "Per molti versi, il problema resta irrisolto.",
+      "translation": "多くの点で、その問題は未解決のままです。",
+      "session": 25
+    },
+    {
+      "id": 492,
+      "expression": "In chiave allusiva （暗示的に）",
+      "grammarNote": "暗示的に",
+      "example": "Il messaggio è espresso in chiave allusiva.",
+      "translation": "そのメッセージは暗示的に表現されています。",
+      "session": 25
+    },
+    {
+      "id": 493,
+      "expression": "A titolo indicativo （参考までに）",
+      "grammarNote": "参考までに",
+      "example": "A titolo indicativo, si riportano alcuni dati.",
+      "translation": "参考までに、いくつかのデータを示します。",
+      "session": 25
+    },
+    {
+      "id": 494,
+      "expression": "In forma problematica （問題提起的に）",
+      "grammarNote": "問題提起的に",
+      "example": "La questione è posta in forma problematica.",
+      "translation": "その問題は問題提起的に提示されています。",
+      "session": 25
+    },
+    {
+      "id": 495,
+      "expression": "Nel loro insieme （全体として）",
+      "grammarNote": "全体として",
+      "example": "Nel loro insieme, i segnali sono contrastanti.",
+      "translation": "全体として、兆候はまちまちです。",
+      "session": 25
+    },
+    {
+      "id": 496,
+      "expression": "In termini sfaccettati（多面的に）",
+      "grammarNote": "多面的に",
+      "example": "Il fenomeno va analizzato in termini sfaccettati.",
+      "translation": "その現象は多面的に分析されるべきです。",
+      "session": 25
+    },
+    {
+      "id": 497,
+      "expression": "Per usare un eufemismo （控えめに言って）",
+      "grammarNote": "控えめに言って",
+      "example": "È stato, per usare un eufemismo, un fallimento.",
+      "translation": "控えめに言って、それは失敗でした。",
+      "session": 25
+    },
+    {
+      "id": 498,
+      "expression": "In senso lato （広義で、専門的でなく）",
+      "grammarNote": "広義で、専門的でなく",
+      "example": "Il termine va inteso in senso lato e non tecnico.",
+      "translation": "その用語は専門的でなく、広義で理解されるべきです。",
+      "session": 25
+    },
+    {
+      "id": 499,
+      "expression": "Contuttele cauteledelcaso （慎重を期して言えば）",
+      "grammarNote": "慎重を期して言えば",
+      "example": "Con tutte le cautele del caso, il risultato è incoraggiante.",
+      "translation": "慎重を期して言えば、その結果は有望です。",
+      "session": 25
+    },
+    {
+      "id": 500,
+      "expression": "In ultima lettura （最終的な読みとして）",
+      "grammarNote": "最終的な読みとして",
+      "example": "In ultima lettura, emerge la necessità di un cambio di paradigma.",
+      "translation": "最終的な読みとして、パラダイム転換の必要性が浮かび上がります。",
+      "session": 25
+    }
+  ]
+}
